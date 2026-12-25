@@ -1,6 +1,8 @@
 {
- "stage": "tools",
+ "stage": "setup",
  "topic": "plane-1",
- "time": "2026-12-26 02:14",
- "notes": []
+ "time": "2026-12-26 02:18",
+ "notes": [
+  "WebSearch returned only page titles and links in this run, no page text, so numbers were kept to the few that titles or basic physics support"
+ ]
 }
