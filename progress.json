@@ -1,7 +1,7 @@
 {
- "stage": "voice",
+ "stage": "drawings",
  "topic": "body-1",
- "time": "2026-12-25 14:40",
+ "time": "2026-12-25 14:48",
  "notes": [
   "voice.py: words missing from the lexicon (becomes, bottles, carries, gets, makes, millimetres ...) were skipped; added to lex-extra.txt of the project"
  ]
