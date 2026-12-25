@@ -1,12 +1,6 @@
 {
- "stage": "done",
- "topic": "body-1",
- "time": "2026-12-25 15:19",
- "notes": [
-  "voice.py: words missing from the lexicon (becomes, bottles, carries, centimetres, gets, intestines, makes, millimetres) were skipped; fixed with lex-extra.txt in the project, worth adding to assets/lex-extra.txt",
-  "sounds.py: creak() with d under 0.28 crashes in env() (attack plus release longer than the sound); used d=0.29",
-  "enqueue.py: last_added.date uses the machine clock in UTC; run it with TZ=Asia/Riyadh",
-  "film.js: a second X: line in the outro builds the wall again from empty; put all names in one X: line",
-  "enqueue.py: posted.txt mixes both platforms, so lessons posted only on TikTok were also taken out of the YouTube list (9 items); restored by hand, filter each list by its own connector"
- ]
+ "stage": "started",
+ "topic": "",
+ "time": "2026-12-26 02:14",
+ "notes": []
 }
