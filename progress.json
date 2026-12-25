@@ -1,8 +1,9 @@
 {
- "stage": "render",
+ "stage": "done",
  "topic": "plane-1",
- "time": "2026-12-26 02:45",
+ "time": "2026-12-26 02:48",
  "notes": [
-  "WebSearch returned only page titles and links in this run, no page text, so numbers were kept to the few that titles or basic physics support"
+  "WebSearch returned only page titles and links in this run, no page text, so numbers were kept to the few that titles or basic physics support",
+  "lex-extra.txt: the word Abha was skipped by the voice; fixed with 'abha ˈ ɑ b h ə' in the project"
  ]
 }

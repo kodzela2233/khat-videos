@@ -1,7 +1,7 @@
 {
  "last_added": {
-  "topic": "body-1",
-  "date": "2026-12-25"
+  "topic": "plane-1",
+  "date": "2026-12-26"
  },
  "youtube": [
   {
@@ -27,6 +27,32 @@
     "stomach",
     "liver",
     "kidney",
+    "تعلم الانجليزية"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-film.mp4",
+   "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-cover.jpg",
+   "title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)",
+   "description": "في شباك طيارتك ثقب، وجناحها ينثني، وأكلك يضيع طعمه فوق. ليش؟\nنعد من 8 إلى 1. كل سر مشروح مرتين: مرة بشي تعرفه من بيتك أو سيارتك، ومرة بمثال من يومك. أي وحدة فاجأتك؟ اكتب رقمها في التعليقات.\n\n0:00 وش بتشوف\n0:17 رنة الطيارة\n1:18 الشباك\n2:20 طقة الأذن\n3:23 الأنوار\n4:22 طعم الأكل\n5:24 الخط الأبيض\n6:30 الجناح\n7:29 الثقب الصغير\n8:39 أي وحدة فاجأتك؟\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي وإنجليزي. الصوت بالذكاء الاصطناعي. الفيديو للمعلومات العامة، وفي الرحلة اسمع كلام الطاقم.\n\nEight strange things in every plane, counted down to number one. Each one is explained twice: with a machine you know, and with something from daily life. Slow, simple English with Arabic text. AI voice.\n\nللقراءة أكثر: FAA, NASA Earthdata, Boeing, Smithsonian (How Things Fly), Royal Aeronautical Society, Cornell University, Fraunhofer IBP, Scientific American, Mayo Clinic, Stanford Medicine.\n\n#طيارة #هل_تعلم #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "شباك الطيارة",
+    "جناح الطيارة",
+    "اسرار الطيران",
+    "سفر",
+    "plane window hole",
+    "contrails",
+    "why planes",
+    "how planes work",
     "تعلم الانجليزية"
    ]
   },
@@ -304,6 +330,44 @@
    "film_title": "لقمة وحدة و8 محطات داخل جسمك (الثامنة ترمي كل شي أول!)"
   },
   {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-hole.mp4",
+   "title": "ليش فيه ثقب في شباك الطيارة؟ #shorts",
+   "description": "ثقب في شباك، وفي السما! وهو هناك عن قصد.\nالجواب في غطا براد الشاي حقكم.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy your plane window has a tiny hole, explained with a spare tyre and a teapot. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "شباك الطيارة",
+    "plane window"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-food.mp4",
+   "title": "ليش أكل الطيارة بلا طعم؟ #shorts",
+   "description": "نفس الأكل ونفس الطباخ، بس فوق يضيع الطعم. مين الحرامي؟\nجرّبها في بيتك: سد خشمك وكل شوكولاتة.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy food loses its taste on a plane. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "اكل الطيارة",
+    "airplane food"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
+  },
+  {
    "kind": "lesson",
    "topic": "electricity",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/slow-5-short.mp4",
@@ -320,6 +384,44 @@
     "breaker",
     "تماس كهربائي"
    ]
+  },
+  {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-line.mp4",
+   "title": "الخط الأبيض ورا الطيارة مو دخان! #shorts",
+   "description": "الكل يقول دخان، وهو ثلج!\nوأنت تسوي مثله بفمك في صبح بارد.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nThe white line behind a plane is not smoke. It is ice. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "الخط الابيض",
+    "contrails"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-window.mp4",
+   "title": "ليش شباك الطيارة ما له زوايا؟ #shorts",
+   "description": "ولا زاوية وحدة، والسبب مو للزينة.\nجرّب الفكرة بكيس بلاستيك ومقص.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy plane windows have no corners, explained with a gas cylinder and a plastic bag. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "شباك الطيارة",
+    "round windows"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
   },
   {
    "kind": "lesson",
@@ -340,6 +442,44 @@
    ]
   },
   {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
+   "title": "ليش أذنك تطق في الطيارة؟ #shorts",
+   "description": "ورا طبلة أذنك غرفة هوا صغيرة، ولها باب.\nشوف الفكرة في باب الثلاجة، وفي قارورة نزلت من الجبل.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy your ears pop on a plane, explained with a fridge door and an empty bottle. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "طقة الاذن",
+    "ears pop"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-wing.mp4",
+   "title": "جناح الطيارة ينثني! عادي؟ #shorts",
+   "description": "شكله يخوّف، بس الجناح اللي ما ينثني أسوأ.\nالسر في زنبرك سيارتك، وفي سنارة السمك.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy plane wings bend, explained with car springs and a fishing rod. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "جناح الطيارة",
+    "wing flex"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
+  },
+  {
    "kind": "lesson",
    "topic": "electricity",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/7-bill.mp4",
@@ -356,6 +496,44 @@
     "electricity bill",
     "فاتورة الكهرباء"
    ]
+  },
+  {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
+   "title": "ليش يطفون الأنوار قبل الهبوط؟ #shorts",
+   "description": "مو عشان تنام. السبب عيونك!\nجرّبها الظهر: ادخل من الشمس لغرفة مظلمة.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy the cabin lights go off before landing. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "انوار الطيارة",
+    "cabin lights"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ding.mp4",
+   "title": "وش معنى الدينق في الطيارة؟ #shorts",
+   "description": "تسمعها كل رحلة، وأغلبها مو لك.\nمثل نغمة أمك في جوالك، ومثل دقة أخوك على الباب.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat the ding on a plane is for. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+   "tags": [
+    "طيارة",
+    "الطيران",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "airplane",
+    "aviation facts",
+    "صوت الطيارة",
+    "airplane ding"
+   ],
+   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
   },
   {
    "kind": "lesson",
@@ -542,46 +720,6 @@
  ],
  "tiktok": [
   {
-   "topic": "animals-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-gecko.mp4",
-   "caption": "يمشي على سقف بيتك، وما عنده صمغ. كيف؟\nالسر في نص مليون شعرة. جرّب الفكرة بدفترين، واكتب: انفتحوا معك؟\nالصوت بالذكاء الاصطناعي.\n#حيوانات #معلومات #هل_تعلم #علوم #animals"
-  },
-  {
-   "topic": "electricity",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/11-ac.mp4",
-   "caption": "الشحنات في جدران بيتك ما توصل لمكان. كيف تضوي لمبة؟\nالجواب عند المنشار. وشوف شاحنك: مكتوب عليه 60Hz.\nدرس 11 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #معلومات #فيزياء #تعلم_على_تيك_توك #electricity"
-  },
-  {
-   "topic": "animals-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-cat.mp4",
-   "caption": "يطيح مقلوب، وينزل على رجوله، وما حوله إلا هوا. كيف؟\nالجواب في كرسي مكتبك، وفي منشفة مبلولة. وسكّر شبابيكك، مو كل طيحة سليمة.\nالصوت بالذكاء الاصطناعي.\n#حيوانات #معلومات #هل_تعلم #علوم #animals"
-  },
-  {
-   "topic": "electricity",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/12-nail.mp4",
-   "caption": "مسمار يشيل الحديد، وبعدها يتركه بزر. كيف؟\nنفس الفكرة اللي ترفع السيارات في السكراب.\nدرس 12 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #مغناطيس #فيزياء #تعلم_على_تيك_توك #electricity"
-  },
-  {
-   "topic": "animals-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-camel.mp4",
-   "caption": "السنام ما فيه ولا قطرة موية. طيب وش داخله؟\nوليش كله فوق ظهره؟ وكم لتر تتوقع يشرب في 13 دقيقة؟ اكتب قبل ما تكمل.\nالصوت بالذكاء الاصطناعي.\n#حيوانات #معلومات #هل_تعلم #علوم #animals"
-  },
-  {
-   "topic": "electricity",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/13-gen.mp4",
-   "caption": "من وين تجي كهرباء بيتك؟ كلها تقريبًا تبدأ من مغناطيس يدور.\nاكتب لنا: كنت تعرف هالمعلومة؟\nدرس 13 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #معلومات #طاقة #تعلم_على_تيك_توك #electricity"
-  },
-  {
-   "topic": "animals-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-eel.mp4",
-   "caption": "فيش بيتك 230 فولت، وهالسمكة تطلع 860!\nجواها حوالي 6,000 خلية صغيرة تشتغل مع بعض، مثل 30 رجال يسحبون شاحنة.\nالصوت بالذكاء الاصطناعي.\n#حيوانات #معلومات #هل_تعلم #علوم #animals"
-  },
-  {
-   "topic": "electricity",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/14-hv.mp4",
-   "caption": "بيتك 230 فولت، والأبراج 380 ألف. ليش هالفرق كله؟\nالسر في الحرارة اللي تضيع في الطريق. ولا تقرب من الأبراج أبدًا.\nدرس 14 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #الضغط_العالي #السلامة #تعلم_على_تيك_توك #electricity"
-  },
-  {
    "topic": "electricity",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/15-tx.mp4",
    "caption": "الصندوق اللي جنب بيتكم ويطن طول اليوم، وش داخله؟\nلا تفتحه ولا تلمسه. شوفه هنا من الداخل.\nدرس 15 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #محولات #معلومات #تعلم_على_تيك_توك #electricity"
@@ -635,6 +773,46 @@
    "topic": "body-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-teeth.mp4",
    "caption": "أقسى شي في جسمك مو العظم. وش هو؟\nومين عنده عادة يفتح القوارير بأسنانه؟ شف آخر المقطع.\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #الاسنان"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-hole.mp4",
+   "caption": "في شباك طيارتك ثقب صغير، وهو عن قصد!\nالجواب في غطا براد الشاي.\nلاحظته قبل كذا؟ اكتب إيه أو لا.\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-food.mp4",
+   "caption": "لا تظلم الطباخ. فيه حرامين يسرقون طعم أكلك فوق!\nسد خشمك وكل شوكولاتة، وبتفهم.\nوش أكثر شي تطلبه في الطيارة؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-line.mp4",
+   "caption": "الخط الأبيض ورا الطيارة مو دخان. ثلج!\nوأنت تسوي مثله بنفَسك في صبح بارد.\nوش كنت تظنه؟ اكتب لنا.\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-window.mp4",
+   "caption": "شبابيك بيتك لها زوايا، وشباك الطيارة لا. ليش؟\nكيس بلاستيك واحد يشرح لك السبب.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
+   "caption": "طق! وش اللي انفتح داخل أذنك وقت النزول؟\nالجواب في باب ثلاجتكم.\nوش تسوي أنت عشان تفتح أذنك؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-wing.mp4",
+   "caption": "الجناح يطلع وينزل قدامك. بينكسر؟\nشوف الفرق بين العود الناشف والسنارة.\nتجلس جنب الجناح ولا بعيد عنه؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
+   "caption": "يطفون الأنوار قبل الهبوط، ومو عشان تنام!\nالسبب عيونك. جرّبها في غرفة مظلمة.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ding.mp4",
+   "caption": "دينق! تسمعها كل رحلة. لمين هي؟\nمثل دقة أخوك على الباب.\nوش كنت تظن معناها؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
   }
  ]
 }
