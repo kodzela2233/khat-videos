@@ -1,6 +1,8 @@
 {
- "stage": "cover",
+ "stage": "render",
  "topic": "kitchen-1",
- "time": "2026-12-27 02:31",
- "notes": []
+ "time": "2026-12-27 02:51",
+ "notes": [
+  "WebSearch returned only page titles and links again, also in extended mode, so numbers were kept to the few that titles or standard physics tables support"
+ ]
 }
