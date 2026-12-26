@@ -1,35 +1,9 @@
 {
  "last_added": {
-  "topic": "plane-1",
-  "date": "2026-12-26"
+  "topic": "kitchen-1",
+  "date": "2026-12-27"
  },
  "youtube": [
-  {
-   "kind": "topic",
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-film.mp4",
-   "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-cover.jpg",
-   "title": "لقمة وحدة و8 محطات داخل جسمك (الثامنة ترمي كل شي أول!)",
-   "description": "تاكل لقمة وتنساها، وداخلك تشتغل غسالة، وباور بانك، ومندوب توصيل.\nامش مع اللقمة من أول سن لآخر قطرة. كل محطة مشروحة مرتين: مرة بجهاز تعرفه من بيتك، ومرة بمثال من يومك. أي محطة فاجأتك؟ اكتب رقمها في التعليقات.\n\n0:00 وش بتشوف\n0:22 الأسنان\n1:15 اللعاب\n2:17 المريء\n3:21 المعدة\n4:19 الأمعاء\n5:21 الكبد\n6:15 الدم\n7:14 الكلية\n8:15 نهاية الرحلة\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي وإنجليزي. الصوت بالذكاء الاصطناعي. الفيديو للمعلومات العامة، وما يغني عن الطبيب.\n\nFollow one bite through eight stations of your body. Each station is explained twice: with a machine from your home, and with something from daily life. Slow, simple English with Arabic text. AI voice.\n\nالأرقام من: Cleveland Clinic, Johns Hopkins Medicine, American Dental Association, Merck Manuals, NIDDK, UCSF, University of Gothenburg, Scientific American, Live Science, Alimentarium, EMBL-EBI, ZOE, Lumen Learning, Wikipedia.\n\n#جسم_الانسان #هل_تعلم #science",
-   "tags": [
-    "جسم الانسان",
-    "الجهاز الهضمي",
-    "رحلة الطعام",
-    "المعدة",
-    "الكبد",
-    "الكلية",
-    "هل تعلم",
-    "معلومات عامة",
-    "علوم",
-    "human body",
-    "digestive system",
-    "how digestion works",
-    "stomach",
-    "liver",
-    "kidney",
-    "تعلم الانجليزية"
-   ]
-  },
   {
    "kind": "topic",
    "topic": "plane-1",
@@ -54,6 +28,31 @@
     "why planes",
     "how planes work",
     "تعلم الانجليزية"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-film.mp4",
+   "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-cover.jpg",
+   "title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)",
+   "description": "الثلاجة المفتوحة تبرّد المطبخ؟ والملح يغلي الموية أسرع؟ والخبز مكانه الثلاجة؟\n8 أشياء تنقال في كل مطبخ، وأنت الحكم. جاوب قبل ما يطلع الجواب، وبعدها شوف السبب مرتين: مرة بجهاز تعرفه، ومرة بمثال من يومك. كم جبت من 8؟ اكتبها في التعليقات.\n\n0:00 وش بتشوف\n0:17 باب الثلاجة\n1:20 البيضة\n2:28 الملح\n3:37 الخبز\n4:37 البصل\n5:41 الزيت\n6:48 كاسة الشاي\n7:53 البخار\n9:07 كم جبت من 8؟\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي وإنجليزي. الصوت بالذكاء الاصطناعي. الفيديو للمعلومات العامة: انتبه من السكين والبخار، ولا تجرب شي فيه نار.\n\nTrue or false? Eight things people say in every kitchen, each one explained twice: with a machine you know, and with something from daily life. Slow, simple English with Arabic text. AI voice.\n\nللقراءة أكثر: University of Illinois Physics, NASA JPL, Cornell University, Live Science, Quadram Institute, Royal Society of Chemistry, HyperPhysics, A Moment of Science.\n\n#مطبخ #هل_تعلم #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "الثلاجة",
+    "البيض المسلوق",
+    "البصل",
+    "الملح والماء",
+    "حفظ الخبز",
+    "true or false",
+    "تعلم الانجليزية",
+    "everyday science"
    ]
   },
   {
@@ -536,6 +535,46 @@
    "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
   },
   {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-fridge.mp4",
+   "title": "تفتح الثلاجة عشان يبرد المطبخ؟ شوف وش يصير #shorts",
+   "description": "المطبخ حر، وفتحت باب الثلاجة. حركة ذكية؟ لا!\nالجواب في مكيفك، وفي سطل ومسبح.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy an open fridge makes your kitchen hotter. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "ثلاجة",
+    "مكيف",
+    "fridge"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-egg.mp4",
+   "title": "كيف تعرف البيضة المسلوقة بدون ما تكسرها؟ #shorts",
+   "description": "بيضتين نفس الشكل. لفهم، وقفهم، واتركهم. وحدة منهم ترجع تلف لحالها!\nالسبب نفسه اللي يخليك تلبس حزام السيارة.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow to tell a boiled egg from a raw one without breaking it. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "بيض",
+    "بيض مسلوق",
+    "egg trick"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
+  },
+  {
    "kind": "lesson",
    "topic": "electricity",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/8-parallel.mp4",
@@ -553,6 +592,46 @@
     "توازي",
     "توالي"
    ]
+  },
+  {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-steam.mp4",
+   "title": "هذي الغيمة مو بخار! #shorts",
+   "description": "الغيمة البيضا اللي فوق الغلاية قطرات موية. البخار الحقيقي قبلها، وما ينشاف.\nوهو اللي يحرق أكثر. افتح الغطا بعيد عن وجهك.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nThe white cloud over your kettle is not steam. The real steam is invisible. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "بخار",
+    "غلاية",
+    "steam"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-onion.mp4",
+   "title": "ليش البصل يبكّيك؟ شوف سكينك! #shorts",
+   "description": "يمكن المشكلة مو في البصلة. السكين التعبانة تفجّر أكياس العصير الصغيرة، وتطير لعيونك.\nوالمثال: علبة عصير، ومقص، وجزمة.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a sharp knife means fewer onion tears. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "بصل",
+    "سكين",
+    "onion"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
   },
   {
    "kind": "lesson",
@@ -574,6 +653,46 @@
    ]
   },
   {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-bread.mp4",
+   "title": "لا تحط الخبز في الثلاجة! #shorts",
+   "description": "في الثلاجة يقسى أسرع بحوالي 6 مرات. طيب وين نحطه؟\nالجواب في ريموت التلفزيون وعلبة أقلام.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy bread gets hard faster in the fridge, and why the freezer is better. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "خبز",
+    "حفظ الخبز",
+    "bread"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-glass.mp4",
+   "title": "ليش الكاسة تنكسر من الشاي الحار؟ #shorts",
+   "description": "تحسب الكاسة السميكة أأمن؟ مو دايم. جهة حارة وجهة باردة، ويتهاوشون.\nوالمثال: شبشب وبسكوتة.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a thick glass can crack when you pour hot tea. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "شاي",
+    "زجاج",
+    "glass"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
+  },
+  {
    "kind": "lesson",
    "topic": "electricity",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/10-lead.mp4",
@@ -591,6 +710,46 @@
     "توصيلة",
     "دفاية"
    ]
+  },
+  {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-salt.mp4",
+   "title": "الملح يخلي الموية تغلي أسرع؟ #shorts",
+   "description": "كلنا سمعناها. والصحيح عكسها، بس شوي.\nطيب ليش تطلع فقاعات لما تحط الملح؟ شوف للأخير.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nDoes salt make water boil faster? No, and here is why you still see bubbles. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "ملح",
+    "غليان الماء",
+    "salt"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
+  },
+  {
+   "kind": "topic",
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-oil.mp4",
+   "title": "زيت يحترق؟ لا تكب عليه موية! #shorts",
+   "description": "الزيت أخف من الموية، فالموية تنزل تحته وتصير بخار، وترمي النار لفوق.\nطف النار، وحط الغطا. ولو كبرت، اطلع واطلب المساعدة.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you must never put water on burning oil. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "tags": [
+    "مطبخ",
+    "معلومات عامة",
+    "هل تعلم",
+    "علوم",
+    "صح ولا خطأ",
+    "kitchen science",
+    "food facts",
+    "حريق الزيت",
+    "السلامة في المطبخ",
+    "kitchen safety"
+   ],
+   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
   },
   {
    "kind": "lesson",
@@ -720,61 +879,6 @@
  ],
  "tiktok": [
   {
-   "topic": "electricity",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/15-tx.mp4",
-   "caption": "الصندوق اللي جنب بيتكم ويطن طول اليوم، وش داخله؟\nلا تفتحه ولا تلمسه. شوفه هنا من الداخل.\nدرس 15 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #محولات #معلومات #تعلم_على_تيك_توك #electricity"
-  },
-  {
-   "topic": "electricity",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/16-motor.mp4",
-   "caption": "ما فيه شي يدف المروحة، طيب ليش تدور؟\nولو مروحتك تطن وما تدور، طفّها على طول.\nدرس 16 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #معلومات #فيزياء #تعلم_على_تيك_توك #electricity"
-  },
-  {
-   "topic": "electricity",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/17-three.mp4",
-   "caption": "ليش أسلاك الأبراج تجي ثلاث ثلاث؟\nثلاثة يدفون دوّامة بالدور، وتفهم الثلاثة فاز.\nدرس 17 في الكهرباء من الصفر. الصوت بالذكاء الاصطناعي.\n#كهرباء #هندسة_كهربائية #معلومات #تعلم_على_تيك_توك #electricity"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-stomach.mp4",
-   "caption": "معدتك فيها حمض أقوى من الليمون. طيب ليش ما تاكل نفسها؟\nوصوت بطنك وأنت جوعان، تدري وش هو؟\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #المعدة"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-throat.mp4",
-   "caption": "مقلوب، والأكل للحين يوصل لمعدته. كيف؟\nالجواب في معجون أسنانك. كنت تدري؟ (لا تجربها بالأكل)\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-intestine.mp4",
-   "caption": "أمعاءك لو تنفرد تغطي شقة صغيرة. كيف دخلت في بطنك؟\nالجواب في فلتر سيارتك. توقعتها؟\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-kidney.mp4",
-   "caption": "كليتينك تصفّي 180 لتر كل يوم، وتطلّع الزين والخراب مع بعض أول. ليش؟\nالجواب في درجك المحيوس!\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #الكلى"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-saliva.mp4",
-   "caption": "امضغ خبز سادة دقيقة كاملة. ليش يصير حالي؟\nجرّبها الليلة واكتب: حلا طعمه معك؟\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-liver.mp4",
-   "caption": "تنام الليل كله بدون أكل. مين يعطيك الطاقة؟\nعندك باور بانك داخلك، تعرف وش اسمه؟\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #الكبد"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-blood.mp4",
-   "caption": "دمك يلف على جسمك كله. في كم تتوقع: ساعة، ولا دقيقة؟\nاكتب توقعك قبل ما تكمل المقطع.\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #القلب"
-  },
-  {
-   "topic": "body-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-s-teeth.mp4",
-   "caption": "أقسى شي في جسمك مو العظم. وش هو؟\nومين عنده عادة يفتح القوارير بأسنانه؟ شف آخر المقطع.\nالصوت بالذكاء الاصطناعي.\n#جسم_الانسان #معلومات #هل_تعلم #علوم #الاسنان"
-  },
-  {
    "topic": "plane-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-hole.mp4",
    "caption": "في شباك طيارتك ثقب صغير، وهو عن قصد!\nالجواب في غطا براد الشاي.\nلاحظته قبل كذا؟ اكتب إيه أو لا.\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
@@ -813,6 +917,46 @@
    "topic": "plane-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ding.mp4",
    "caption": "دينق! تسمعها كل رحلة. لمين هي؟\nمثل دقة أخوك على الباب.\nوش كنت تظن معناها؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-fridge.mp4",
+   "caption": "فتحت الثلاجة عشان يبرد المطبخ؟ أنت كذا تسخّنه!\nمين في بيتكم يسويها؟ منشن له.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-egg.mp4",
+   "caption": "مسلوقة ولا نية؟ لفها، وقفها بإصبعك، واتركها.\nجربها الليلة، واكتب: ضبطت معك؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-steam.mp4",
+   "caption": "الغيمة البيضا مو بخار! البخار الحقيقي ما تقدر تشوفه.\nكنت تدري؟ اكتب إيه أو لا.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-onion.mp4",
+   "caption": "تبكي من البصل؟ يمكن العيب في سكينك!\nوش حيلتكم في البيت عشان ما تبكون؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-bread.mp4",
+   "caption": "خبزك في الثلاجة؟ يقسى أسرع بحوالي 6 مرات!\nوين تحطونه في بيتكم: الثلاجة، الفريزر، ولا برا؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-glass.mp4",
+   "caption": "كاسة سميكة وشاي يغلي؟ انتبه!\nانكسرت معك كاسة قبل كذا؟ وش كان فيها؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-salt.mp4",
+   "caption": "الملح يغلي الموية أسرع؟ لا!\nطيب ليش تطلع فقاعات؟ جاوب قبل ما تكمل.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-oil.mp4",
+   "caption": "معلومة ممكن تنقذ بيت: لا تكب موية على زيت محترق.\nطف النار، وغطّه. أرسلها لأهلك.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
   }
  ]
 }
