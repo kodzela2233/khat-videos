@@ -1,6 +1,9 @@
 {
- "stage": "cover",
+ "stage": "done",
  "topic": "panel-1",
- "time": "2026-12-28 02:51",
- "notes": []
+ "time": "2026-12-28 02:56",
+ "notes": [
+  "WebSearch returned only page titles and links again (standard and extended), so few numbers were used",
+  "The run started inside a checkout of this repository in detached HEAD; git checkout main fixed it, and the tools and project were kept in the session scratch folder outside the repository"
+ ]
 }

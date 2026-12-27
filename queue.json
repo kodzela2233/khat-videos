@@ -1,7 +1,7 @@
 {
  "last_added": {
-  "topic": "kitchen-1",
-  "date": "2026-12-27"
+  "topic": "panel-1",
+  "date": "2026-12-28"
  },
  "youtube": [
   {
@@ -109,6 +109,32 @@
   },
   {
    "kind": "topic",
+   "topic": "panel-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-film.mp4",
+   "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-cover.jpg",
+   "title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)",
+   "description": "حديدة تنثني لحالها وتنقذ بيتك، ومسمار مرخي ممكن يحرقه، وسلك واحد لو انقطع يجي تلفزيونك لين 400 فولت.\nنفتح لك لوحة الكهرباء هنا بالرسم، عشان ما تفتحها أنت. كل سر مشروح مرتين: مرة بشي تعرفه من بيتك، ومرة بمثال من يومك. خمّن قبل ما يطلع الجواب، واكتب رقمك من 7 في التعليقات.\n\n0:00 وش بتشوف\n0:18 الحارس البطيء\n1:23 الحارس السريع\n2:27 الرئيسي\n3:33 قاطع الفرن\n4:35 الصعقة\n5:37 ألوان الأسلاك\n6:38 المسمار المرخي\n7:44 السلك المقطوع\n8:52 كم وحدة عرفت؟\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي وإنجليزي. الصوت بالذكاء الاصطناعي. الفيديو للمعلومات العامة: لا تفك غطا اللوحة ولا تلمس أي سلك، وأي شغل فيها خلّه لكهربائي مؤهل.\n\nWhat is inside your electrical panel? Eight secrets, each one explained twice: with something you know from home, and with something from daily life. Slow, simple English with Arabic text. AI voice.\n\nللقراءة أكثر: ABB, Eaton, OpenStax College Physics, NIST, IET, HSE, Caruna, UCSB Physics.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: https://volt-site.kodzelakhaled.workers.dev\n#كهرباء #السلامة_الكهربائية #electricity",
+   "tags": [
+    "كهرباء",
+    "لوحة الكهرباء",
+    "قاطع كهرباء",
+    "طبلون الكهرباء",
+    "السلامة الكهربائية",
+    "تعلم الكهرباء",
+    "كهرباء المنازل",
+    "نيوترل",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "circuit breaker",
+    "electrical panel",
+    "neutral wire",
+    "how circuit breakers work",
+    "تعلم الانجليزية"
+   ]
+  },
+  {
+   "kind": "topic",
    "topic": "elec-1",
    "format": "tall",
    "n": 1,
@@ -131,6 +157,31 @@
     "faraday cage"
    ],
    "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-neutral.mp4",
+   "title": "انقطع سلك واحد، واللمبة صارت شمس! ليش؟ #shorts",
+   "description": "ما زاد شي، نقص سلك واحد، وارتفع الفولت!\nوفي الآخر العلامة اللي لازم تنتبه لها في بيتك.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat happens when the neutral wire breaks. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: https://volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #neutral",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "نيوترل",
+    "ارتفاع الفولت",
+    "neutral wire",
+    "voltage"
+   ],
+   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
   },
   {
    "kind": "topic",
@@ -158,6 +209,31 @@
   },
   {
    "kind": "topic",
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 2,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-screw.mp4",
+   "title": "مسمار صغير ممكن يحرق بيت! كيف؟ #shorts",
+   "description": "لا طقة ولا شرارة، والقاطع ما يحس فيه.\nبس خشمك وأذنك يحسون. شوف كيف.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow one loose screw in the panel can start a fire. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: https://volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #safety",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "حريق كهربائي",
+    "لوحة الكهرباء",
+    "loose connection",
+    "electrical fire"
+   ],
+   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
+  },
+  {
+   "kind": "topic",
    "topic": "elec-1",
    "format": "tall",
    "n": 3,
@@ -179,6 +255,31 @@
     "magnet"
    ],
    "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 3,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
+   "title": "مين طفّى الكهرباء؟ حديدة تنثني لحالها! #shorts",
+   "description": "داخل القاطع حديدة من معدنين، تحمى وتنثني وتفصل.\nومكواتك ممكن فيها نفس الحديدة.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a circuit breaker trips: a strip of two metals that bends. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: https://volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #breaker",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "قاطع كهرباء",
+    "ليش القاطع يفصل",
+    "circuit breaker",
+    "bimetal"
+   ],
+   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
   },
   {
    "kind": "topic",
@@ -204,6 +305,31 @@
     "السلامة الكهربائية"
    ],
    "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 4,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
+   "title": "سلكين زرق، واحد بس فيه الخطر! أي واحد؟ #shorts",
+   "description": "في البيت الجديد الأزرق له معنى، وفي بعض البيوت القديمة له معنى ثاني.\nعشان كذا الكهربائي ما يصدّق اللون أبدًا.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you can never trust the color of a wire. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: https://volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #wires",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "ألوان الأسلاك",
+    "سلك أزرق",
+    "wire colors",
+    "neutral"
+   ],
+   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
   },
   {
    "kind": "lesson",
@@ -500,13 +626,6 @@
   {
    "topic": "elec-1",
    "format": "tall",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-car.mp4",
-   "caption": "صاعقة تضرب السيارة، والسواق سليم!\nكنت تحسبها من كفرات المطاط؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #صاعقة #برق #هل_تعلم #electricity"
-  },
-  {
-   "topic": "elec-1",
-   "format": "tall",
    "n": 2,
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-static.mp4",
    "caption": "باب السيارة يكهربك؟ هذي ممكن توصل 10 آلاف فولت!\nجرّب الحركة اللي في آخر المقطع، واكتب: نفعت ولا لا؟\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #سيارات #هل_تعلم #معلومات #electricity"
@@ -524,6 +643,34 @@
    "n": 4,
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
    "caption": "هالزر في لوحة بيتك يحرس حياتك!\nدوّره اليوم، واكتب: لقيته ولا لا؟\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+  },
+  {
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-neutral.mp4",
+   "caption": "انقطع سلك واحد، وجا اللمبة 400 فولت!\nصار عندكم مرة لمبة تقوى ولمبة تضعف؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #نيوترل #السلامة #هل_تعلم #electricity"
+  },
+  {
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 2,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-screw.mp4",
+   "caption": "مسمار واحد مرخي ممكن يحرق بيت، والقاطع ما يحس فيه!\nقد شميت ريحة حريق من فيش أو لوحة؟ اكتب لنا.\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+  },
+  {
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 3,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
+   "caption": "حديدة تنثني لحالها، وتطفي أنوار بيتك!\nوش أكثر جهاز يفصل القاطع عندكم؟ اكتبه.\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #قاطع #هل_تعلم #معلومات #electricity"
+  },
+  {
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 4,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
+   "caption": "سلكين زرق، وواحد بس حي. أي واحد؟\nاكتب جوابك قبل ما تكمل المقطع.\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
   }
  ],
  "tiktok_reserve": [],
