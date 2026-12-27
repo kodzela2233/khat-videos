@@ -6,6 +6,58 @@
  "youtube": [
   {
    "kind": "topic",
+   "topic": "animals-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-film.mp4",
+   "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-cover.jpg",
+   "title": "9 حيوانات فيها أجهزة من بيتك (التاسع جلده شاشة!)",
+   "description": "الزرافة فيها دينمو موية، والخفاش فيه حساس باركنق، وفيه سمكة أقوى من فيش بيتك.\n9 حيوانات، وكل واحد مشروح مرتين: مرة بجهاز تعرفه من بيتك، ومرة بمثال من يومك. خمّن الجهاز قبل ما يطلع الجواب، واكتب نتيجتك من 8 في التعليقات.\n\n0:00 وش بتشوف\n0:18 الزرافة\n1:29 الخفاش\n2:41 السمكة الكهربائية\n3:44 القطو\n4:47 الجمل\n5:47 الوزغ\n6:47 الفيل\n7:51 الدجاجة\n8:47 الأخطبوط\n9:48 كم جهاز عرفت؟\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي وإنجليزي. الصوت بالذكاء الاصطناعي.\n\nNine animals, nine machines from your home, and a second example from daily life for each one. A giraffe has a water pump, a bat has a parking sensor, and an octopus wears a screen. Slow, simple English with Arabic text. AI voice.\n\nالأرقام من: Nature, Scientific American, Physics Today, PBS, Cornell University, USGS, Library of Congress, University of Notre Dame, National Geographic, Audubon, Popular Science, Live Science, EarthDate.\n\n#حيوانات #هل_تعلم #animals",
+   "tags": [
+    "حيوانات",
+    "معلومات عن الحيوانات",
+    "غرائب الحيوانات",
+    "هل تعلم",
+    "علوم",
+    "معلومات عامة",
+    "animals",
+    "animal facts",
+    "how animals work",
+    "giraffe",
+    "bat",
+    "electric eel",
+    "camel",
+    "gecko",
+    "octopus",
+    "تعلم الانجليزية"
+   ]
+  },
+  {
+   "kind": "topic",
+   "topic": "body-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-film.mp4",
+   "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/body-1-cover.jpg",
+   "title": "لقمة وحدة و8 محطات داخل جسمك (الثامنة ترمي كل شي أول!)",
+   "description": "تاكل لقمة وتنساها، وداخلك تشتغل غسالة، وباور بانك، ومندوب توصيل.\nامش مع اللقمة من أول سن لآخر قطرة. كل محطة مشروحة مرتين: مرة بجهاز تعرفه من بيتك، ومرة بمثال من يومك. أي محطة فاجأتك؟ اكتب رقمها في التعليقات.\n\n0:00 وش بتشوف\n0:22 الأسنان\n1:15 اللعاب\n2:17 المريء\n3:21 المعدة\n4:19 الأمعاء\n5:21 الكبد\n6:15 الدم\n7:14 الكلية\n8:15 نهاية الرحلة\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي وإنجليزي. الصوت بالذكاء الاصطناعي. الفيديو للمعلومات العامة، وما يغني عن الطبيب.\n\nFollow one bite through eight stations of your body. Each station is explained twice: with a machine from your home, and with something from daily life. Slow, simple English with Arabic text. AI voice.\n\nالأرقام من: Cleveland Clinic, Johns Hopkins Medicine, American Dental Association, Merck Manuals, NIDDK, UCSF, University of Gothenburg, Scientific American, Live Science, Alimentarium, EMBL-EBI, ZOE, Lumen Learning, Wikipedia.\n\n#جسم_الانسان #هل_تعلم #science",
+   "tags": [
+    "جسم الانسان",
+    "الجهاز الهضمي",
+    "رحلة الطعام",
+    "المعدة",
+    "الكبد",
+    "الكلية",
+    "هل تعلم",
+    "معلومات عامة",
+    "علوم",
+    "human body",
+    "digestive system",
+    "how digestion works",
+    "stomach",
+    "liver",
+    "kidney",
+    "تعلم الانجليزية"
+   ]
+  },
+  {
+   "kind": "topic",
    "topic": "plane-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-film.mp4",
    "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-cover.jpg",
