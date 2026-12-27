@@ -108,6 +108,104 @@
    ]
   },
   {
+   "kind": "topic",
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-car.mp4",
+   "title": "صاعقة ضربت السيارة، ليش السواق سليم؟ #shorts",
+   "description": "السبب مو كفرات المطاط مثل ما يقولون.\nالحديد يلف الكهرباء من حوله، مثل المطر على الشمسية.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you are safe in a car when lightning hits it. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #lightning",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "صاعقة",
+    "برق",
+    "lightning",
+    "faraday cage"
+   ],
+   "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 2,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-static.mp4",
+   "title": "ليش باب السيارة يكهربك؟ وكيف تمنعها #shorts",
+   "description": "ممكن توصل 10 آلاف فولت، وما تضرك. وفيش الجدار 230 بس وممكن يقتل!\nوفي الآخر حركة بسيطة تخلي الباب ما يكهربك.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy the car door shocks you, and how to stop it. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #electricity",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "كهرباء ساكنة",
+    "سيارات",
+    "static electricity"
+   ],
+   "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 3,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-cook.mp4",
+   "title": "موية تغلي على زجاج بارد! كيف؟ #shorts",
+   "description": "ما فيه نار تحت القدر، بس لفة سلك نحاس.\nولو حطيت قدر زجاج ما يصير شي. ليش؟\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow an induction cooker heats the pot and not the glass. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #induction",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "طباخ كهربائي",
+    "induction cooker",
+    "magnet"
+   ],
+   "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 4,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
+   "title": "وش يسوي زر TEST في لوحة الكهرباء؟ #shorts",
+   "description": "قاطع يعد الكهرباء اللي تطلع واللي ترجع، ولو نقصت يفصل في رمشة عين.\nاضغط زر TEST في بيتك. ولو ما فصل، كلّم كهربائي.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat the TEST button in your electrical panel does. In simple English with Arabic text. AI voice.\n\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#shorts #كهرباء #السلامة",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "قاطع كهرباء",
+    "لوحة الكهرباء",
+    "rcd",
+    "السلامة الكهربائية"
+   ],
+   "film_title": ""
+  },
+  {
    "kind": "lesson",
    "topic": "electricity",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/slow-2-volt.mp4",
@@ -398,7 +496,36 @@
    ]
   }
  ],
- "tiktok": [],
+ "tiktok": [
+  {
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-car.mp4",
+   "caption": "صاعقة تضرب السيارة، والسواق سليم!\nكنت تحسبها من كفرات المطاط؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #صاعقة #برق #هل_تعلم #electricity"
+  },
+  {
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 2,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-static.mp4",
+   "caption": "باب السيارة يكهربك؟ هذي ممكن توصل 10 آلاف فولت!\nجرّب الحركة اللي في آخر المقطع، واكتب: نفعت ولا لا؟\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #سيارات #هل_تعلم #معلومات #electricity"
+  },
+  {
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 3,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-cook.mp4",
+   "caption": "الموية تغلي، والزجاج اللي جنبها بارد!\nطباخ بيتكم غاز ولا كهرباء؟ اكتب لنا.\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #مطبخ #هل_تعلم #معلومات #electricity"
+  },
+  {
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 4,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
+   "caption": "هالزر في لوحة بيتك يحرس حياتك!\nدوّره اليوم، واكتب: لقيته ولا لا؟\nالصوت بالذكاء الاصطناعي.\n\nتعلّم الكهرباء من الصفر، أول الدروس مجاني: volt-site.kodzelakhaled.workers.dev\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+  }
+ ],
  "tiktok_reserve": [],
  "parked": {
   "why": "He wants electricity in the short clips (27 Dec 2026). These wait here, no task posts them.",
