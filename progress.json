@@ -1,8 +1,11 @@
 {
- "stage": "render",
+ "stage": "done",
  "topic": "pump-1",
- "time": "2026-12-31 14:47",
+ "time": "2026-12-31 14:49",
  "notes": [
-  "WebSearch gave only titles and links again; no number is used that a title does not confirm"
+  "WebSearch gave only titles and links again; no number is used that a title does not confirm",
+  "All critics gave 3 for comment and wow in round 1; a last line with a two-answer question and one big picture change helped, some points stayed at 3",
+  "Critics' answers come as messages, not in the tool result",
+  "Arabic lines over about 40 letters can take three rows; check.py allows 54"
  ]
 }
