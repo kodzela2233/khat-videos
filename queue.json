@@ -1,7 +1,7 @@
 {
  "last_added": {
-  "topic": "panel-1",
-  "date": "2026-12-28"
+  "topic": "tower-1",
+  "date": "2026-12-31"
  },
  "youtube": [
   {
@@ -135,6 +135,31 @@
   },
   {
    "kind": "topic",
+   "topic": "tower-1",
+   "format": "steps",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/tower-1-ball.mp4",
+   "hook": "fact",
+   "title": "ليش معلقين كرة 660 طن داخل البرج؟ #shorts",
+   "description": "كرة وزنها 660 طن معلقة فوق في برج، وعن قصد!\nثلاث خطوات تشرح لك كيف تهدّي حركة البرج مع الهوا.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a 660-ton ball hangs inside a skyscraper: the tuned mass damper in three steps. In simple English with Arabic text. AI voice.\n\n#shorts #هندسة #engineering",
+   "tags": [
+    "هندسة",
+    "هندسة مدنية",
+    "ناطحات السحاب",
+    "هل تعلم",
+    "معلومات عامة",
+    "فيزياء",
+    "engineering",
+    "skyscraper",
+    "tuned mass damper",
+    "taipei 101",
+    "how it works",
+    "shorts"
+   ],
+   "film_title": ""
+  },
+  {
+   "kind": "topic",
    "topic": "elec-1",
    "format": "tall",
    "n": 1,
@@ -255,6 +280,31 @@
   },
   {
    "kind": "topic",
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 2,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-screw.mp4",
+   "title": "مسمار صغير ممكن يحرق بيت! كيف؟ #shorts",
+   "description": "لا طقة ولا شرارة، والقاطع ما يحس فيه.\nبس خشمك وأذنك يحسون. شوف كيف.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow one loose screw in the panel can start a fire. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #safety",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "حريق كهربائي",
+    "لوحة الكهرباء",
+    "loose connection",
+    "electrical fire"
+   ],
+   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
+  },
+  {
+   "kind": "topic",
    "topic": "animals-2",
    "format": "tall",
    "n": 3,
@@ -278,12 +328,12 @@
   },
   {
    "kind": "topic",
-   "topic": "panel-1",
+   "topic": "elec-1",
    "format": "tall",
-   "n": 2,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-screw.mp4",
-   "title": "مسمار صغير ممكن يحرق بيت! كيف؟ #shorts",
-   "description": "لا طقة ولا شرارة، والقاطع ما يحس فيه.\nبس خشمك وأذنك يحسون. شوف كيف.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow one loose screw in the panel can start a fire. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #safety",
+   "n": 3,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-cook.mp4",
+   "title": "موية تغلي على زجاج بارد! كيف؟ #shorts",
+   "description": "ما فيه نار تحت القدر، بس لفة سلك نحاس.\nولو حطيت قدر زجاج ما يصير شي. ليش؟\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow an induction cooker heats the pot and not the glass. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #induction",
    "tags": [
     "كهرباء",
     "تعلم الكهرباء",
@@ -294,10 +344,34 @@
     "learn electricity",
     "electrical engineering",
     "shorts",
-    "حريق كهربائي",
-    "لوحة الكهرباء",
-    "loose connection",
-    "electrical fire"
+    "طباخ كهربائي",
+    "induction cooker",
+    "magnet"
+   ],
+   "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 3,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
+   "title": "مين طفّى الكهرباء؟ حديدة تنثني لحالها! #shorts",
+   "description": "داخل القاطع حديدة من معدنين، تحمى وتنثني وتفصل.\nومكواتك ممكن فيها نفس الحديدة.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a circuit breaker trips: a strip of two metals that bends. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #breaker",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "قاطع كهرباء",
+    "ليش القاطع يفصل",
+    "circuit breaker",
+    "bimetal"
    ],
    "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
   },
@@ -328,10 +402,10 @@
    "kind": "topic",
    "topic": "elec-1",
    "format": "tall",
-   "n": 3,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-cook.mp4",
-   "title": "موية تغلي على زجاج بارد! كيف؟ #shorts",
-   "description": "ما فيه نار تحت القدر، بس لفة سلك نحاس.\nولو حطيت قدر زجاج ما يصير شي. ليش؟\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow an induction cooker heats the pot and not the glass. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #induction",
+   "n": 4,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
+   "title": "وش يسوي زر TEST في لوحة الكهرباء؟ #shorts",
+   "description": "قاطع يعد الكهرباء اللي تطلع واللي ترجع، ولو نقصت يفصل في رمشة عين.\nاضغط زر TEST في بيتك. ولو ما فصل، كلّم كهربائي.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat the TEST button in your electrical panel does. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #السلامة",
    "tags": [
     "كهرباء",
     "تعلم الكهرباء",
@@ -342,11 +416,37 @@
     "learn electricity",
     "electrical engineering",
     "shorts",
-    "طباخ كهربائي",
-    "induction cooker",
-    "magnet"
+    "قاطع كهرباء",
+    "لوحة الكهرباء",
+    "rcd",
+    "السلامة الكهربائية"
    ],
    "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 4,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
+   "title": "سلكين زرق، واحد بس فيه الخطر! أي واحد؟ #shorts",
+   "description": "في البيت الجديد الأزرق له معنى، وفي بعض البيوت القديمة له معنى ثاني.\nعشان كذا الكهربائي ما يصدّق اللون أبدًا.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you can never trust the color of a wire. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #wires",
+   "tags": [
+    "كهرباء",
+    "تعلم الكهرباء",
+    "كهرباء من الصفر",
+    "هل تعلم",
+    "علوم",
+    "electricity",
+    "learn electricity",
+    "electrical engineering",
+    "shorts",
+    "ألوان الأسلاك",
+    "سلك أزرق",
+    "wire colors",
+    "neutral"
+   ],
+   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
   },
   {
    "kind": "topic",
@@ -373,31 +473,6 @@
   },
   {
    "kind": "topic",
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 3,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
-   "title": "مين طفّى الكهرباء؟ حديدة تنثني لحالها! #shorts",
-   "description": "داخل القاطع حديدة من معدنين، تحمى وتنثني وتفصل.\nومكواتك ممكن فيها نفس الحديدة.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a circuit breaker trips: a strip of two metals that bends. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #breaker",
-   "tags": [
-    "كهرباء",
-    "تعلم الكهرباء",
-    "كهرباء من الصفر",
-    "هل تعلم",
-    "علوم",
-    "electricity",
-    "learn electricity",
-    "electrical engineering",
-    "shorts",
-    "قاطع كهرباء",
-    "ليش القاطع يفصل",
-    "circuit breaker",
-    "bimetal"
-   ],
-   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
-  },
-  {
-   "kind": "topic",
    "topic": "animals-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-gecko.mp4",
    "title": "كيف يمشي الوزغ على السقف؟ #shorts",
@@ -416,31 +491,6 @@
   },
   {
    "kind": "topic",
-   "topic": "elec-1",
-   "format": "tall",
-   "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
-   "title": "وش يسوي زر TEST في لوحة الكهرباء؟ #shorts",
-   "description": "قاطع يعد الكهرباء اللي تطلع واللي ترجع، ولو نقصت يفصل في رمشة عين.\nاضغط زر TEST في بيتك. ولو ما فصل، كلّم كهربائي.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat the TEST button in your electrical panel does. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #السلامة",
-   "tags": [
-    "كهرباء",
-    "تعلم الكهرباء",
-    "كهرباء من الصفر",
-    "هل تعلم",
-    "علوم",
-    "electricity",
-    "learn electricity",
-    "electrical engineering",
-    "shorts",
-    "قاطع كهرباء",
-    "لوحة الكهرباء",
-    "rcd",
-    "السلامة الكهربائية"
-   ],
-   "film_title": ""
-  },
-  {
-   "kind": "topic",
    "topic": "animals-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-cat.mp4",
    "title": "ليش القطو ينزل على رجوله؟ #shorts",
@@ -456,31 +506,6 @@
     "قطط"
    ],
    "film_title": "9 حيوانات فيها أجهزة من بيتك (التاسع جلده شاشة!)"
-  },
-  {
-   "kind": "topic",
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
-   "title": "سلكين زرق، واحد بس فيه الخطر! أي واحد؟ #shorts",
-   "description": "في البيت الجديد الأزرق له معنى، وفي بعض البيوت القديمة له معنى ثاني.\nعشان كذا الكهربائي ما يصدّق اللون أبدًا.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you can never trust the color of a wire. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #wires",
-   "tags": [
-    "كهرباء",
-    "تعلم الكهرباء",
-    "كهرباء من الصفر",
-    "هل تعلم",
-    "علوم",
-    "electricity",
-    "learn electricity",
-    "electrical engineering",
-    "shorts",
-    "ألوان الأسلاك",
-    "سلك أزرق",
-    "wire colors",
-    "neutral"
-   ],
-   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
   },
   {
    "kind": "topic",
@@ -1270,6 +1295,15 @@
  ],
  "tiktok": [
   {
+   "topic": "tower-1",
+   "format": "steps",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/tower-1-ball.mp4",
+   "caption": "كرة وزنها 660 طن معلقة داخل البرج، وعن قصد!\nلو كنت فوق والبرج يتمايل، تقعد ولا تنزل؟\nالصوت بالذكاء الاصطناعي.\n#هندسة #ناطحات_السحاب #هل_تعلم #معلومات #engineering",
+   "kind": "engineering",
+   "hook": "fact"
+  },
+  {
    "topic": "elec-1",
    "format": "tall",
    "n": 2,
@@ -1319,21 +1353,11 @@
    "caption": "انقطع سلك واحد، وجا اللمبة 400 فولت!\nصار عندكم مرة لمبة تقوى ولمبة تضعف؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #نيوترل #السلامة #هل_تعلم #electricity"
   },
   {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
-   "caption": "طق! وش اللي انفتح داخل أذنك وقت النزول؟\nالجواب في باب ثلاجتكم.\nوش تسوي أنت عشان تفتح أذنك؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
    "topic": "panel-1",
    "format": "tall",
    "n": 2,
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-screw.mp4",
    "caption": "مسمار واحد مرخي ممكن يحرق بيت، والقاطع ما يحس فيه!\nقد شميت ريحة حريق من فيش أو لوحة؟ اكتب لنا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
-  },
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-wing.mp4",
-   "caption": "الجناح يطلع وينزل قدامك. بينكسر؟\nشوف الفرق بين العود الناشف والسنارة.\nتجلس جنب الجناح ولا بعيد عنه؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
   },
   {
    "topic": "panel-1",
@@ -1343,16 +1367,28 @@
    "caption": "حديدة تنثني لحالها، وتطفي أنوار بيتك!\nوش أكثر جهاز يفصل القاطع عندكم؟ اكتبه.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #قاطع #هل_تعلم #معلومات #electricity"
   },
   {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
-   "caption": "يطفون الأنوار قبل الهبوط، ومو عشان تنام!\nالسبب عيونك. جرّبها في غرفة مظلمة.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
    "topic": "panel-1",
    "format": "tall",
    "n": 4,
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
    "caption": "سلكين زرق، وواحد بس حي. أي واحد؟\nاكتب جوابك قبل ما تكمل المقطع.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+  }
+ ],
+ "tiktok_reserve": [
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
+   "caption": "طق! وش اللي انفتح داخل أذنك وقت النزول؟\nالجواب في باب ثلاجتكم.\nوش تسوي أنت عشان تفتح أذنك؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-wing.mp4",
+   "caption": "الجناح يطلع وينزل قدامك. بينكسر؟\nشوف الفرق بين العود الناشف والسنارة.\nتجلس جنب الجناح ولا بعيد عنه؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
+   "caption": "يطفون الأنوار قبل الهبوط، ومو عشان تنام!\nالسبب عيونك. جرّبها في غرفة مظلمة.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
   },
   {
    "topic": "plane-1",
@@ -1399,6 +1435,5 @@
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-oil.mp4",
    "caption": "معلومة ممكن تنقذ بيت: لا تكب موية على زيت محترق.\nطف النار، وغطّه. أرسلها لأهلك.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
   }
- ],
- "tiktok_reserve": []
+ ]
 }
