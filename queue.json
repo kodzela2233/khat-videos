@@ -426,31 +426,6 @@
   },
   {
    "kind": "topic",
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
-   "title": "سلكين زرق، واحد بس فيه الخطر! أي واحد؟ #shorts",
-   "description": "في البيت الجديد الأزرق له معنى، وفي بعض البيوت القديمة له معنى ثاني.\nعشان كذا الكهربائي ما يصدّق اللون أبدًا.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you can never trust the color of a wire. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #wires",
-   "tags": [
-    "كهرباء",
-    "تعلم الكهرباء",
-    "كهرباء من الصفر",
-    "هل تعلم",
-    "علوم",
-    "electricity",
-    "learn electricity",
-    "electrical engineering",
-    "shorts",
-    "ألوان الأسلاك",
-    "سلك أزرق",
-    "wire colors",
-    "neutral"
-   ],
-   "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
-  },
-  {
-   "kind": "topic",
    "topic": "animals-2",
    "format": "tall",
    "n": 5,
@@ -1116,25 +1091,6 @@
   },
   {
    "kind": "topic",
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ding.mp4",
-   "title": "وش معنى الدينق في الطيارة؟ #shorts",
-   "description": "تسمعها كل رحلة، وأغلبها مو لك.\nمثل نغمة أمك في جوالك، ومثل دقة أخوك على الباب.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat the ding on a plane is for. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
-   "tags": [
-    "طيارة",
-    "الطيران",
-    "هل تعلم",
-    "معلومات عامة",
-    "علوم",
-    "airplane",
-    "aviation facts",
-    "صوت الطيارة",
-    "airplane ding"
-   ],
-   "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
-  },
-  {
-   "kind": "topic",
    "topic": "kitchen-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-fridge.mp4",
    "title": "تفتح الثلاجة عشان يبرد المطبخ؟ شوف وش يصير #shorts",
@@ -1256,29 +1212,9 @@
   {
    "kind": "topic",
    "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-salt.mp4",
-   "title": "الملح يخلي الموية تغلي أسرع؟ #shorts",
-   "description": "كلنا سمعناها. والصحيح عكسها، بس شوي.\nطيب ليش تطلع فقاعات لما تحط الملح؟ شوف للأخير.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nDoes salt make water boil faster? No, and here is why you still see bubbles. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
-   "tags": [
-    "مطبخ",
-    "معلومات عامة",
-    "هل تعلم",
-    "علوم",
-    "صح ولا خطأ",
-    "kitchen science",
-    "food facts",
-    "ملح",
-    "غليان الماء",
-    "salt"
-   ],
-   "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
-  },
-  {
-   "kind": "topic",
-   "topic": "kitchen-1",
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-oil.mp4",
    "title": "زيت يحترق؟ لا تكب عليه موية! #shorts",
-   "description": "الزيت أخف من الموية، فالموية تنزل تحته وتصير بخار، وترمي النار لفوق.\nطف النار، وحط الغطا. ولو كبرت، اطلع واطلب المساعدة.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you must never put water on burning oil. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+   "description": "الزيت أخف من الموية، فالموية تنزل تحته وتصير بخار، وترمي النار لفوق.\nسكّر الغاز، وحط الغطا. ولو كبرت، اطلع واطلب المساعدة.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you must never put water on burning oil. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
    "tags": [
     "مطبخ",
     "معلومات عامة",
@@ -1323,32 +1259,24 @@
    "hook": "fact"
   },
   {
-   "topic": "animals-2",
-   "format": "tall",
-   "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-2-giraffe.mp4",
-   "caption": "مخها فوق قلبها بمترين! كيف يوصل له الدم؟\nالجواب في دينمو بيتكم. كنت تدري؟\nالصوت بالذكاء الاصطناعي.\n#زرافة #حيوانات #هل_تعلم #معلومات #giraffe"
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-wing.mp4",
+   "caption": "الجناح يطلع وينزل قدامك. بينكسر؟\nشوف الفرق بين العود الناشف والسنارة.\nتجلس جنب الجناح ولا بعيد عنه؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
   },
   {
-   "topic": "elec-1",
-   "format": "tall",
-   "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
-   "caption": "هالزر في لوحة بيتك يحرس حياتك!\nدوّره اليوم، واكتب: لقيته ولا لا؟\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-egg.mp4",
+   "caption": "مسلوقة ولا نية؟ لفها، وقفها بإصبعك، واتركها.\nجربها الليلة، واكتب: ضبطت معك؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
   },
   {
-   "topic": "animals-2",
-   "format": "tall",
-   "n": 5,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-2-bat.mp4",
-   "caption": "ظلام تام، وما يصدم في شي! كيف؟\nسيارتك تسوي نفس الحركة كل يوم. عرفتها قبل ما تطلع؟\nالصوت بالذكاء الاصطناعي.\n#خفاش #حيوانات #هل_تعلم #معلومات #animals"
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-oil.mp4",
+   "caption": "معلومة ممكن تنقذ بيت: لا تكب موية على زيت محترق.\nسكّر الغاز، وغطّه. أرسلها لأهلك.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
   },
   {
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-neutral.mp4",
-   "caption": "انقطع سلك واحد، وجا اللمبة 400 فولت!\nصار عندكم مرة لمبة تقوى ولمبة تضعف؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #نيوترل #السلامة #هل_تعلم #electricity"
+   "topic": "kitchen-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-glass.mp4",
+   "caption": "كاسة سميكة وشاي يغلي؟ انتبه!\nانكسرت معك كاسة قبل كذا؟ وش كان فيها؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
   },
   {
    "topic": "panel-1",
@@ -1358,55 +1286,11 @@
    "caption": "مسمار واحد مرخي ممكن يحرق بيت، والقاطع ما يحس فيه!\nقد شميت ريحة حريق من فيش أو لوحة؟ اكتب لنا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
   },
   {
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 3,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
-   "caption": "حديدة تنثني لحالها، وتطفي أنوار بيتك!\nوش أكثر جهاز يفصل القاطع عندكم؟ اكتبه.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #قاطع #هل_تعلم #معلومات #electricity"
-  },
-  {
-   "topic": "panel-1",
+   "topic": "animals-2",
    "format": "tall",
    "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
-   "caption": "سلكين زرق، وواحد بس حي. أي واحد؟\nاكتب جوابك قبل ما تكمل المقطع.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
-  }
- ],
- "tiktok_reserve": [
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
-   "caption": "طق! وش اللي انفتح داخل أذنك وقت النزول؟\nالجواب في باب ثلاجتكم.\nوش تسوي أنت عشان تفتح أذنك؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-wing.mp4",
-   "caption": "الجناح يطلع وينزل قدامك. بينكسر؟\nشوف الفرق بين العود الناشف والسنارة.\nتجلس جنب الجناح ولا بعيد عنه؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
-   "caption": "يطفون الأنوار قبل الهبوط، ومو عشان تنام!\nالسبب عيونك. جرّبها في غرفة مظلمة.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ding.mp4",
-   "caption": "دينق! تسمعها كل رحلة. لمين هي؟\nمثل دقة أخوك على الباب.\nوش كنت تظن معناها؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-fridge.mp4",
-   "caption": "فتحت الثلاجة عشان يبرد المطبخ؟ أنت كذا تسخّنه!\nمين في بيتكم يسويها؟ منشن له.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-egg.mp4",
-   "caption": "مسلوقة ولا نية؟ لفها، وقفها بإصبعك، واتركها.\nجربها الليلة، واكتب: ضبطت معك؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-steam.mp4",
-   "caption": "الغيمة البيضا مو بخار! البخار الحقيقي ما تقدر تشوفه.\nكنت تدري؟ اكتب إيه أو لا.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-2-giraffe.mp4",
+   "caption": "مخها فوق قلبها بمترين! كيف يوصل له الدم؟\nالجواب في دينمو بيتكم. كنت تدري؟\nالصوت بالذكاء الاصطناعي.\n#زرافة #حيوانات #هل_تعلم #معلومات #giraffe"
   },
   {
    "topic": "kitchen-1",
@@ -1419,19 +1303,141 @@
    "caption": "خبزك في الثلاجة؟ يقسى أسرع بحوالي 6 مرات!\nوين تحطونه في بيتكم: الثلاجة، الفريزر، ولا برا؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
   },
   {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-glass.mp4",
-   "caption": "كاسة سميكة وشاي يغلي؟ انتبه!\nانكسرت معك كاسة قبل كذا؟ وش كان فيها؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-neutral.mp4",
+   "caption": "انقطع سلك واحد، وجا اللمبة 300 فولت!\nصار عندكم مرة لمبة تقوى ولمبة تضعف؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #نيوترل #السلامة #هل_تعلم #electricity"
   },
   {
    "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-salt.mp4",
-   "caption": "الملح يغلي الموية أسرع؟ لا!\nطيب ليش تطلع فقاعات؟ جاوب قبل ما تكمل.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-fridge.mp4",
+   "caption": "فتحت الثلاجة عشان يبرد المطبخ؟ أنت كذا تسخّنه!\nمين في بيتكم يسويها؟ منشن له.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
+   "caption": "طق! وش اللي انفتح داخل أذنك وقت النزول؟\nالجواب في باب ثلاجتكم.\nوش تسوي أنت عشان تفتح أذنك؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+  },
+  {
+   "topic": "panel-1",
+   "format": "tall",
+   "n": 3,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
+   "caption": "حديدة تنثني لحالها، وتطفي أنوار بيتك!\nوش أكثر جهاز يفصل القاطع عندكم؟ اكتبه.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #قاطع #هل_تعلم #معلومات #electricity"
+  },
+  {
+   "topic": "animals-2",
+   "format": "tall",
+   "n": 5,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-2-bat.mp4",
+   "caption": "ظلام تام، وما يصدم في شي! كيف؟\nسيارتك تسوي نفس الحركة كل يوم. عرفتها قبل ما تطلع؟\nالصوت بالذكاء الاصطناعي.\n#خفاش #حيوانات #هل_تعلم #معلومات #animals"
+  },
+  {
+   "topic": "elec-1",
+   "format": "tall",
+   "n": 4,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
+   "caption": "هالزر في لوحة بيتك يحرس حياتك!\nدوّره اليوم، واكتب: لقيته ولا لا؟\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+  },
+  {
+   "topic": "plane-1",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
+   "caption": "يطفون الأنوار قبل الهبوط، ومو عشان تنام!\nالسبب عيونك. جرّبها في غرفة مظلمة.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
   },
   {
    "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-oil.mp4",
-   "caption": "معلومة ممكن تنقذ بيت: لا تكب موية على زيت محترق.\nطف النار، وغطّه. أرسلها لأهلك.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-steam.mp4",
+   "caption": "الغيمة البيضا مو بخار! البخار الحقيقي ما تقدر تشوفه.\nكنت تدري؟ اكتب إيه أو لا.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
   }
- ]
+ ],
+ "tiktok_reserve": [],
+ "held": {
+  "why": "the viewer said no on 1 January 2027: repair first, do not post",
+  "tiktok": [
+   {
+    "topic": "panel-1",
+    "format": "tall",
+    "n": 4,
+    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
+    "caption": "سلكين زرق، وواحد بس حي. أي واحد؟\nاكتب جوابك قبل ما تكمل المقطع.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+   },
+   {
+    "topic": "plane-1",
+    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ding.mp4",
+    "caption": "دينق! تسمعها كل رحلة. لمين هي؟\nمثل دقة أخوك على الباب.\nوش كنت تظن معناها؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+   },
+   {
+    "topic": "kitchen-1",
+    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-salt.mp4",
+    "caption": "الملح يغلي الموية أسرع؟ لا!\nطيب ليش تطلع فقاعات؟ جاوب قبل ما تكمل.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+   }
+  ],
+  "youtube": [
+   {
+    "kind": "topic",
+    "topic": "panel-1",
+    "format": "tall",
+    "n": 4,
+    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-colors.mp4",
+    "title": "سلكين زرق، واحد بس فيه الخطر! أي واحد؟ #shorts",
+    "description": "في البيت الجديد الأزرق له معنى، وفي بعض البيوت القديمة له معنى ثاني.\nعشان كذا الكهربائي ما يصدّق اللون أبدًا.\n\nالفيديو الكامل، 8 أسرار في لوحة بيتك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you can never trust the color of a wire. In simple English with Arabic text. AI voice.\n\n#shorts #كهرباء #wires",
+    "tags": [
+     "كهرباء",
+     "تعلم الكهرباء",
+     "كهرباء من الصفر",
+     "هل تعلم",
+     "علوم",
+     "electricity",
+     "learn electricity",
+     "electrical engineering",
+     "shorts",
+     "ألوان الأسلاك",
+     "سلك أزرق",
+     "wire colors",
+     "neutral"
+    ],
+    "film_title": "افتح لوحة بيتك معي: 8 أسرار تحرسك (الثامن أخوفهم!)"
+   },
+   {
+    "kind": "topic",
+    "topic": "plane-1",
+    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ding.mp4",
+    "title": "وش معنى الدينق في الطيارة؟ #shorts",
+    "description": "تسمعها كل رحلة، وأغلبها مو لك.\nمثل نغمة أمك في جوالك، ومثل دقة أخوك على الباب.\n\nالفيديو الكامل، 8 أشياء في الطيارة ما أحد شرحها لك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat the ding on a plane is for. In simple English with Arabic text. AI voice.\n\n#shorts #طيارة #aviation",
+    "tags": [
+     "طيارة",
+     "الطيران",
+     "هل تعلم",
+     "معلومات عامة",
+     "علوم",
+     "airplane",
+     "aviation facts",
+     "صوت الطيارة",
+     "airplane ding"
+    ],
+    "film_title": "8 أشياء في الطيارة ما أحد شرحها لك (رقم 1 جنب راسك!)"
+   },
+   {
+    "kind": "topic",
+    "topic": "kitchen-1",
+    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-salt.mp4",
+    "title": "الملح يخلي الموية تغلي أسرع؟ #shorts",
+    "description": "كلنا سمعناها. والصحيح عكسها، بس شوي.\nطيب ليش تطلع فقاعات لما تحط الملح؟ شوف للأخير.\n\nالفيديو الكامل، 8 أشياء كل يوم في مطبخك: FILM_LINK\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nDoes salt make water boil faster? No, and here is why you still see bubbles. In simple English with Arabic text. AI voice.\n\n#shorts #مطبخ #science",
+    "tags": [
+     "مطبخ",
+     "معلومات عامة",
+     "هل تعلم",
+     "علوم",
+     "صح ولا خطأ",
+     "kitchen science",
+     "food facts",
+     "ملح",
+     "غليان الماء",
+     "salt"
+    ],
+    "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
+   }
+  ]
+ }
 }
