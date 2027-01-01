@@ -1,34 +1,9 @@
 {
  "last_added": {
-  "topic": "lighter-1",
-  "date": "2027-01-01"
+  "topic": "lighter-2",
+  "date": "2027-01-02"
  },
  "youtube": [
-  {
-   "kind": "topic",
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-film.mp4",
-   "cover": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-cover.jpg",
-   "title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)",
-   "description": "الثلاجة المفتوحة تبرّد المطبخ؟ والملح يغلي الموية أسرع؟ والخبز مكانه الثلاجة؟\n8 أشياء تنقال في كل مطبخ، وأنت الحكم. جاوب قبل ما يطلع الجواب، وبعدها شوف السبب مرتين: مرة بجهاز تعرفه، ومرة بمثال من يومك. كم جبت من 8؟ اكتبها في التعليقات.\n\n0:00 وش بتشوف\n0:17 باب الثلاجة\n1:20 البيضة\n2:28 الملح\n3:37 الخبز\n4:37 البصل\n5:41 الزيت\n6:48 كاسة الشاي\n7:53 البخار\n9:07 كم جبت من 8؟\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي وإنجليزي. الصوت بالذكاء الاصطناعي. الفيديو للمعلومات العامة: انتبه من السكين والبخار، ولا تجرب شي فيه نار.\n\nTrue or false? Eight things people say in every kitchen, each one explained twice: with a machine you know, and with something from daily life. Slow, simple English with Arabic text. AI voice.\n\nللقراءة أكثر: University of Illinois Physics, NASA JPL, Cornell University, Live Science, Quadram Institute, Royal Society of Chemistry, HyperPhysics, A Moment of Science.\n\n#مطبخ #هل_تعلم #science",
-   "tags": [
-    "مطبخ",
-    "معلومات عامة",
-    "هل تعلم",
-    "علوم",
-    "صح ولا خطأ",
-    "kitchen science",
-    "food facts",
-    "الثلاجة",
-    "البيض المسلوق",
-    "البصل",
-    "الملح والماء",
-    "حفظ الخبز",
-    "true or false",
-    "تعلم الانجليزية",
-    "everyday science"
-   ]
-  },
   {
    "kind": "topic",
    "topic": "panel-1",
@@ -57,63 +32,13 @@
   },
   {
    "kind": "topic",
-   "topic": "lift-1",
+   "topic": "lighter-2",
    "format": "steps",
    "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-1-lift.mp4",
-   "hook": "fact",
-   "title": "انقطع حبل المصعد! ليش ما تطيح؟ #shorts",
-   "description": "نفتح العمارة ونشوف وش يمسك المصعد: أربعة حبال أو أكثر، وثقل أثقل من المصعد الفاضي، وفرامل طوارئ تعض السكة.\nوأخطر شي مو الحبل، الباب. لا تفتحه بالقوة.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat happens when an elevator cable snaps, cut open in 3D. In simple English with Arabic text. AI voice.\n\n#shorts #مصعد #engineering",
-   "tags": [
-    "مصعد",
-    "هندسة",
-    "كيف يشتغل المصعد",
-    "هل تعلم",
-    "علوم",
-    "elevator",
-    "how elevators work",
-    "engineering",
-    "3D",
-    "learn english",
-    "shorts"
-   ],
-   "film_title": ""
-  },
-  {
-   "kind": "topic",
-   "topic": "lock-1",
-   "format": "steps",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lock-1-lock.mp4",
-   "hook": "fact",
-   "title": "صورة مفتاحك تفتح بيتك؟ #shorts",
-   "description": "نفتح القفل ونشوف من داخل: خمس مسامير صغيرة، ومفتاحك يرفعهم كلهم على خط واحد. والغلط؟ مسمار واحد طالع شوي.\nوعلماء نسخوا مفتاح من صورة من بُعد 60 متر، فلا تنزّل صورة مفتاحك.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow a lock knows your key, cut open in 3D, and why you should never post a photo of it. In simple English with Arabic text. AI voice.\n\n#shorts #قفل #engineering",
-   "tags": [
-    "قفل",
-    "مفتاح",
-    "كيف يشتغل القفل",
-    "هندسة",
-    "هل تعلم",
-    "علوم",
-    "lock",
-    "how locks work",
-    "pin tumbler",
-    "engineering",
-    "3D",
-    "learn english",
-    "shorts"
-   ],
-   "film_title": ""
-  },
-  {
-   "kind": "topic",
-   "topic": "lighter-1",
-   "format": "steps",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lighter-1-lighter.mp4",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lighter-2-lighter.mp4",
    "hook": "question",
    "title": "ليش ما تنفجر الولاعة بيدك؟ #shorts",
-   "description": "نار فوق، وغاز سايل تحتها على طول. نفتح الولاعة ونشوف ليش النار ما تدخل: داخلها ما فيه هوا، والنار بدون هوا تختنق.\nبس بالسيارة الحارة الضغط يزيد لين تنفجر، فلا تخليها بالسيارة.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a lighter does not blow up in your hand, cut open in 3D, and why you never leave it in a hot car. In simple English with Arabic text. AI voice.\n\n#shorts #ولاعة #engineering",
+   "description": "نار فوق، وغاز سايل تحتها على طول. نفتح الولاعة ونشوف ليش النار ما تقدر تعيش جوّا: ما فيه ولا ذرة هوا.\nبس بالسيارة وقت الحر الضغط يزيد لين تنفجر، فلا تخليها على الطبلون.\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a lighter does not blow up in your hand, cut open in 3D, and why you never leave it in a hot car. Slow, simple English with Arabic text. AI voice.\n\n#shorts #ولاعة #engineering",
    "tags": [
     "ولاعة",
     "كيف تشتغل الولاعة",
@@ -132,52 +57,51 @@
   },
   {
    "kind": "topic",
-   "topic": "tower-1",
+   "topic": "lock-2",
    "format": "steps",
    "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/tower-1-ball.mp4",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lock-2-key.mp4",
    "hook": "fact",
-   "title": "ليش معلقين كرة 660 طن داخل البرج؟ #shorts",
-   "description": "كرة وزنها 660 طن معلقة فوق في برج، وعن قصد!\nثلاث خطوات تشرح لك كيف تهدّي حركة البرج مع الهوا.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a 660-ton ball hangs inside a skyscraper: the tuned mass damper in three steps. In simple English with Arabic text. AI voice.\n\n#shorts #هندسة #engineering",
+   "title": "صورة مفتاحك تفتح بيتك؟ #shorts",
+   "description": "نفتح القفل ونشوف من داخل: خمس مسامير، ومفتاحك رقم سري محفور بالحديد. واللي يصوّره يقدر ينسخه.\nوعلماء صوّروا مفتاح من سطح عمارة على بُعد 60 متر ونسخوه، فلا تنزّل صورة مفتاحك.\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy you should never post a photo of your key: a lock cut open in 3D. Slow, simple English with Arabic text. AI voice.\n\n#shorts #قفل #engineering",
    "tags": [
+    "قفل",
+    "مفتاح",
+    "كيف يشتغل القفل",
+    "أمان البيت",
     "هندسة",
-    "هندسة مدنية",
-    "ناطحات السحاب",
     "هل تعلم",
-    "معلومات عامة",
-    "فيزياء",
-    "engineering",
-    "skyscraper",
-    "tuned mass damper",
-    "taipei 101",
-    "how it works",
+    "lock",
+    "how locks work",
+    "pin tumbler",
+    "3D",
+    "learn english",
     "shorts"
    ],
    "film_title": ""
   },
   {
    "kind": "topic",
-   "topic": "pump-1",
+   "topic": "lift-2",
    "format": "steps",
    "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/pump-1-crane.mp4",
-   "hook": "question",
-   "title": "كيف وصلت الرافعة فوق البرج؟ #shorts",
-   "description": "ما أحد شالها لفوق.\nترفع راسها بنفسها، وتدخّل تحته قطعة جديدة، وتعيدها.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow a tower crane lifts itself, piece by piece. In simple English with Arabic text. AI voice.\n\n#shorts #هندسة #engineering",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-2-rope.mp4",
+   "hook": "fact",
+   "title": "لو انقطع حبل المصعد، تطيح؟ #shorts",
+   "description": "نفتح العمارة ونشوف وش يمسك المصعد: أربعة حبال أو أكثر، وعجلة صغيرة فوق تحس بسرعتك، وفرامل طوارئ تعض السكة.\nالخطر مو بالحبل، بالباب: لا تفتحه بالقوة أبد.\n\nالكلام إنجليزي بسيط وبطيء، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat happens when an elevator cable snaps, cut open in 3D. Slow, simple English with Arabic text. AI voice.\n\n#shorts #مصعد #engineering",
    "tags": [
+    "مصعد",
+    "كيف يشتغل المصعد",
+    "سلامة",
     "هندسة",
     "هل تعلم",
     "علوم",
-    "كيف تشتغل الأشياء",
-    "engineering",
-    "how it works",
+    "elevator",
+    "how elevators work",
+    "elevator safety",
+    "3D",
     "learn english",
-    "shorts",
-    "رافعة",
-    "رافعة برجية",
-    "أبراج",
-    "tower crane",
-    "skyscraper"
+    "shorts"
    ],
    "film_title": ""
   },
@@ -519,42 +443,6 @@
     "خفاش",
     "bat",
     "echolocation"
-   ],
-   "film_title": "9 حيوانات فيها أجهزة من بيتك (التاسع جلده شاشة!)"
-  },
-  {
-   "kind": "topic",
-   "topic": "animals-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-gecko.mp4",
-   "title": "كيف يمشي الوزغ على السقف؟ #shorts",
-   "description": "يمشي على سقف بيتك، وما عنده صمغ. كيف؟\nالسر في نص مليون شعرة في كل رجل. وتقدر تجرّب الفكرة بدفترين.\n\nالفيديو الكامل، 9 حيوانات فيها أجهزة من بيتك: https://www.youtube.com/watch?v=MGD8DMBNK5U\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow a gecko walks on your ceiling without glue. In simple English with Arabic text. AI voice.\n\n#shorts #حيوانات #animals",
-   "tags": [
-    "حيوانات",
-    "معلومات عن الحيوانات",
-    "هل تعلم",
-    "علوم",
-    "animals",
-    "animal facts",
-    "gecko",
-    "وزغ"
-   ],
-   "film_title": "9 حيوانات فيها أجهزة من بيتك (التاسع جلده شاشة!)"
-  },
-  {
-   "kind": "topic",
-   "topic": "animals-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-1-cat.mp4",
-   "title": "ليش القطو ينزل على رجوله؟ #shorts",
-   "description": "يطيح مقلوب، وينزل على رجوله، وما حوله إلا هوا. كيف؟\nالجواب في كرسي مكتبك، وفي منشفة مبلولة. وسكّر شبابيكك، مو كل طيحة سليمة.\n\nالفيديو الكامل، 9 حيوانات فيها أجهزة من بيتك: https://www.youtube.com/watch?v=MGD8DMBNK5U\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a cat lands on its feet, explained with an office chair and a wet towel. In simple English with Arabic text. AI voice.\n\n#shorts #حيوانات #animals",
-   "tags": [
-    "حيوانات",
-    "معلومات عن الحيوانات",
-    "هل تعلم",
-    "علوم",
-    "animals",
-    "animal facts",
-    "cat",
-    "قطط"
    ],
    "film_title": "9 حيوانات فيها أجهزة من بيتك (التاسع جلده شاشة!)"
   },
@@ -1305,118 +1193,7 @@
    "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
   }
  ],
- "tiktok": [
-  {
-   "topic": "lock-1",
-   "format": "steps",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lock-1-lock.mp4",
-   "caption": "صورة مفتاحك تكفي تفتح بيتك! كيف؟\nداخل القفل خمس مسامير، ومفتاحك رقم سري محفور بالحديد.\nمين من ربعك يسوّيها وينزّل مفتاح بيته؟ منشنه قبل يجيه الحرامي.\nالصوت بالذكاء الاصطناعي.\n#قفل #مفتاح #هندسة #هل_تعلم #engineering",
-   "kind": "engineering",
-   "hook": "fact"
-  },
-  {
-   "topic": "lighter-1",
-   "format": "steps",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lighter-1-lighter.mp4",
-   "caption": "نار فوق، وغاز سايل تحتها. ليش ولاعتك ما تنفجر بيدك؟\nالسر: داخلها ما فيه هوا، والنار بدون هوا تختنق.\nوتدري؟ أول ولاعة أقدم من الكبريت!\nمين خويك اللي دايم ينساها بالسيارة؟ منشنه قبل لا تنفجر.\nالصوت بالذكاء الاصطناعي.\n#ولاعة #سلامة #هندسة #هل_تعلم #engineering",
-   "kind": "home",
-   "hook": "question"
-  },
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-wing.mp4",
-   "caption": "الجناح يطلع وينزل قدامك. بينكسر؟\nشوف الفرق بين العود الناشف والسنارة.\nتجلس جنب الجناح ولا بعيد عنه؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-egg.mp4",
-   "caption": "مسلوقة ولا نية؟ لفها، وقفها بإصبعك، واتركها.\nجربها الليلة، واكتب: ضبطت معك؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-oil.mp4",
-   "caption": "معلومة ممكن تنقذ بيت: لا تكب موية على زيت محترق.\nسكّر الغاز، وغطّه. أرسلها لأهلك.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-glass.mp4",
-   "caption": "كاسة سميكة وشاي يغلي؟ انتبه!\nانكسرت معك كاسة قبل كذا؟ وش كان فيها؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 2,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-screw.mp4",
-   "caption": "مسمار واحد مرخي ممكن يحرق بيت، والقاطع ما يحس فيه!\nقد شميت ريحة حريق من فيش أو لوحة؟ اكتب لنا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
-  },
-  {
-   "topic": "animals-2",
-   "format": "tall",
-   "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-2-giraffe.mp4",
-   "caption": "مخها فوق قلبها بمترين! كيف يوصل له الدم؟\nالجواب في دينمو بيتكم. كنت تدري؟\nالصوت بالذكاء الاصطناعي.\n#زرافة #حيوانات #هل_تعلم #معلومات #giraffe"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-onion.mp4",
-   "caption": "تبكي من البصل؟ يمكن العيب في سكينك!\nوش حيلتكم في البيت عشان ما تبكون؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-bread.mp4",
-   "caption": "خبزك في الثلاجة؟ يقسى أسرع بحوالي 6 مرات!\nوين تحطونه في بيتكم: الثلاجة، الفريزر، ولا برا؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-neutral.mp4",
-   "caption": "انقطع سلك واحد، وجا اللمبة 300 فولت!\nصار عندكم مرة لمبة تقوى ولمبة تضعف؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #نيوترل #السلامة #هل_تعلم #electricity"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-fridge.mp4",
-   "caption": "فتحت الثلاجة عشان يبرد المطبخ؟ أنت كذا تسخّنه!\nمين في بيتكم يسويها؟ منشن له.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  },
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
-   "caption": "طق! وش اللي انفتح داخل أذنك وقت النزول؟\nالجواب في باب ثلاجتكم.\nوش تسوي أنت عشان تفتح أذنك؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
-   "topic": "panel-1",
-   "format": "tall",
-   "n": 3,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
-   "caption": "حديدة تنثني لحالها، وتطفي أنوار بيتك!\nوش أكثر جهاز يفصل القاطع عندكم؟ اكتبه.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #قاطع #هل_تعلم #معلومات #electricity"
-  },
-  {
-   "topic": "animals-2",
-   "format": "tall",
-   "n": 5,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-2-bat.mp4",
-   "caption": "ظلام تام، وما يصدم في شي! كيف؟\nسيارتك تسوي نفس الحركة كل يوم. عرفتها قبل ما تطلع؟\nالصوت بالذكاء الاصطناعي.\n#خفاش #حيوانات #هل_تعلم #معلومات #animals"
-  },
-  {
-   "topic": "elec-1",
-   "format": "tall",
-   "n": 4,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
-   "caption": "هالزر في لوحة بيتك يحرس حياتك!\nدوّره اليوم، واكتب: لقيته ولا لا؟\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
-  },
-  {
-   "topic": "plane-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
-   "caption": "يطفون الأنوار قبل الهبوط، ومو عشان تنام!\nالسبب عيونك. جرّبها في غرفة مظلمة.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
-  },
-  {
-   "topic": "kitchen-1",
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-steam.mp4",
-   "caption": "الغيمة البيضا مو بخار! البخار الحقيقي ما تقدر تشوفه.\nكنت تدري؟ اكتب إيه أو لا.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
-  }
- ],
+ "tiktok": [],
  "tiktok_reserve": [],
  "held": {
   "why": "the viewer said no on 1 January 2027: repair first, do not post",
@@ -1504,6 +1281,176 @@
     ],
     "film_title": "صح ولا خطأ؟ 8 أشياء كل يوم في مطبخك (الأخير ما ينشاف!)"
    }
-  ]
+  ],
+  "too_fast": {
+   "why": "1 January 2027, he: the video is far too fast. The slow versions (lift-2, lock-2, lighter-2) take their place.",
+   "youtube": [
+    {
+     "kind": "topic",
+     "topic": "lift-1",
+     "format": "steps",
+     "n": 1,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-1-lift.mp4",
+     "hook": "fact",
+     "title": "انقطع حبل المصعد! ليش ما تطيح؟ #shorts",
+     "description": "نفتح العمارة ونشوف وش يمسك المصعد: أربعة حبال أو أكثر، وثقل أثقل من المصعد الفاضي، وفرامل طوارئ تعض السكة.\nوأخطر شي مو الحبل، الباب. لا تفتحه بالقوة.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat happens when an elevator cable snaps, cut open in 3D. In simple English with Arabic text. AI voice.\n\n#shorts #مصعد #engineering",
+     "tags": [
+      "مصعد",
+      "هندسة",
+      "كيف يشتغل المصعد",
+      "هل تعلم",
+      "علوم",
+      "elevator",
+      "how elevators work",
+      "engineering",
+      "3D",
+      "learn english",
+      "shorts"
+     ],
+     "film_title": ""
+    },
+    {
+     "kind": "topic",
+     "topic": "lock-1",
+     "format": "steps",
+     "n": 1,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lock-1-lock.mp4",
+     "hook": "fact",
+     "title": "صورة مفتاحك تفتح بيتك؟ #shorts",
+     "description": "نفتح القفل ونشوف من داخل: خمس مسامير صغيرة، ومفتاحك يرفعهم كلهم على خط واحد. والغلط؟ مسمار واحد طالع شوي.\nوعلماء نسخوا مفتاح من صورة من بُعد 60 متر، فلا تنزّل صورة مفتاحك.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow a lock knows your key, cut open in 3D, and why you should never post a photo of it. In simple English with Arabic text. AI voice.\n\n#shorts #قفل #engineering",
+     "tags": [
+      "قفل",
+      "مفتاح",
+      "كيف يشتغل القفل",
+      "هندسة",
+      "هل تعلم",
+      "علوم",
+      "lock",
+      "how locks work",
+      "pin tumbler",
+      "engineering",
+      "3D",
+      "learn english",
+      "shorts"
+     ],
+     "film_title": ""
+    },
+    {
+     "kind": "topic",
+     "topic": "lighter-1",
+     "format": "steps",
+     "n": 1,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lighter-1-lighter.mp4",
+     "hook": "question",
+     "title": "ليش ما تنفجر الولاعة بيدك؟ #shorts",
+     "description": "نار فوق، وغاز سايل تحتها على طول. نفتح الولاعة ونشوف ليش النار ما تدخل: داخلها ما فيه هوا، والنار بدون هوا تختنق.\nبس بالسيارة الحارة الضغط يزيد لين تنفجر، فلا تخليها بالسيارة.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a lighter does not blow up in your hand, cut open in 3D, and why you never leave it in a hot car. In simple English with Arabic text. AI voice.\n\n#shorts #ولاعة #engineering",
+     "tags": [
+      "ولاعة",
+      "كيف تشتغل الولاعة",
+      "سلامة",
+      "هندسة",
+      "هل تعلم",
+      "علوم",
+      "lighter",
+      "how a lighter works",
+      "butane",
+      "3D",
+      "learn english",
+      "shorts"
+     ],
+     "film_title": ""
+    }
+   ]
+  },
+  "waiting_for_his_yes": {
+   "why": "Eleven clips went out on 1 January 2027. From the sixth post in 24 hours on, TikTok shows a clip to nobody (1 to 5 views), so these wait here until he has decided how many a day go out.",
+   "tiktok": [
+    {
+     "topic": "lighter-2",
+     "format": "steps",
+     "n": 1,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lighter-2-lighter.mp4",
+     "caption": "ولاعتك فيها غاز سايل، والنار فوقه على طول! ليش ما تنفجر بيدك؟\nالسر: جوّا ما فيه ولا ذرة هوا، والنار تنخنق.\nمين اللي دايم ينسى ولاعته بالسيارة؟ منشنه قبل لا تنفجر.\nالصوت بالذكاء الاصطناعي.\n#ولاعة #سلامة #هندسة #هل_تعلم #engineering",
+     "kind": "home",
+     "hook": "question"
+    },
+    {
+     "topic": "lock-2",
+     "format": "steps",
+     "n": 1,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lock-2-key.mp4",
+     "caption": "نزّلت صورة مفتاح بيتك؟ احذفها الحين!\nمفتاحك رقم سري من خمس أرقام، واللي يصوّره يقدر ينسخه. وعلماء جرّبوها من سطح عمارة على بُعد 60 متر.\nمين من ربعك ينزّل صورة مفتاحه؟ منشنه قبل يجيه الحرامي.\nالصوت بالذكاء الاصطناعي.\n#قفل #مفتاح #أمان #هل_تعلم #engineering",
+     "kind": "engineering",
+     "hook": "fact"
+    },
+    {
+     "topic": "lift-2",
+     "format": "steps",
+     "n": 1,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-2-rope.mp4",
+     "caption": "درج ولا مصعد؟ اكتبها.\nلو انقطع الحبل ما تطيح: فيه أكثر من حبل، وعجلة صغيرة تحس بسرعتك، وفرامل تعض السكة.\nبس لا تفتح باب المصعد بالقوة أبد.\nمنشن خويك اللي للحين يخاف منه.\nالصوت بالذكاء الاصطناعي.\n#مصعد #هندسة #سلامة #هل_تعلم #engineering",
+     "kind": "engineering",
+     "hook": "fact"
+    },
+    {
+     "topic": "kitchen-1",
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-onion.mp4",
+     "caption": "تبكي من البصل؟ يمكن العيب في سكينك!\nوش حيلتكم في البيت عشان ما تبكون؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+    },
+    {
+     "topic": "kitchen-1",
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-bread.mp4",
+     "caption": "خبزك في الثلاجة؟ يقسى أسرع بحوالي 6 مرات!\nوين تحطونه في بيتكم: الثلاجة، الفريزر، ولا برا؟\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+    },
+    {
+     "topic": "panel-1",
+     "format": "tall",
+     "n": 1,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-neutral.mp4",
+     "caption": "انقطع سلك واحد، وجا اللمبة 300 فولت!\nصار عندكم مرة لمبة تقوى ولمبة تضعف؟ اكتب ايه أو لا.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #نيوترل #السلامة #هل_تعلم #electricity"
+    },
+    {
+     "topic": "kitchen-1",
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-fridge.mp4",
+     "caption": "فتحت الثلاجة عشان يبرد المطبخ؟ أنت كذا تسخّنه!\nمين في بيتكم يسويها؟ منشن له.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+    },
+    {
+     "topic": "plane-1",
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-ear.mp4",
+     "caption": "طق! وش اللي انفتح داخل أذنك وقت النزول؟\nالجواب في باب ثلاجتكم.\nوش تسوي أنت عشان تفتح أذنك؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+    },
+    {
+     "topic": "panel-1",
+     "format": "tall",
+     "n": 3,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/panel-1-s-slow.mp4",
+     "caption": "حديدة تنثني لحالها، وتطفي أنوار بيتك!\nوش أكثر جهاز يفصل القاطع عندكم؟ اكتبه.\nالصوت بالذكاء الاصطناعي.\n#كهرباء #قاطع #هل_تعلم #معلومات #electricity"
+    },
+    {
+     "topic": "animals-2",
+     "format": "tall",
+     "n": 5,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/animals-2-bat.mp4",
+     "caption": "ظلام تام، وما يصدم في شي! كيف؟\nسيارتك تسوي نفس الحركة كل يوم. عرفتها قبل ما تطلع؟\nالصوت بالذكاء الاصطناعي.\n#خفاش #حيوانات #هل_تعلم #معلومات #animals"
+    },
+    {
+     "topic": "elec-1",
+     "format": "tall",
+     "n": 4,
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/elec-1-rcd.mp4",
+     "caption": "هالزر في لوحة بيتك يحرس حياتك!\nدوّره اليوم، واكتب: لقيته ولا لا؟\nالصوت بالذكاء الاصطناعي.\n#كهرباء #السلامة #هل_تعلم #معلومات #electricity"
+    },
+    {
+     "topic": "plane-1",
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/plane-1-s-light.mp4",
+     "caption": "يطفون الأنوار قبل الهبوط، ومو عشان تنام!\nالسبب عيونك. جرّبها في غرفة مظلمة.\nكنت تعرف السبب؟\nالصوت بالذكاء الاصطناعي.\n#طيارة #سفر #هل_تعلم #معلومات #aviation"
+    },
+    {
+     "topic": "kitchen-1",
+     "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/kitchen-1-s-steam.mp4",
+     "caption": "الغيمة البيضا مو بخار! البخار الحقيقي ما تقدر تشوفه.\nكنت تدري؟ اكتب إيه أو لا.\nالصوت بالذكاء الاصطناعي.\n#مطبخ #معلومات #هل_تعلم #علوم #science"
+    }
+   ]
+  }
  }
 }
