@@ -1,6 +1,6 @@
 {
  "last_added": {
-  "topic": "lift-1",
+  "topic": "lock-1",
   "date": "2027-01-01"
  },
  "youtube": [
@@ -72,6 +72,32 @@
     "علوم",
     "elevator",
     "how elevators work",
+    "engineering",
+    "3D",
+    "learn english",
+    "shorts"
+   ],
+   "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "lock-1",
+   "format": "steps",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lock-1-lock.mp4",
+   "hook": "fact",
+   "title": "صورة مفتاحك تفتح بيتك؟ #shorts",
+   "description": "نفتح القفل ونشوف من داخل: خمس مسامير صغيرة، ومفتاحك يرفعهم كلهم على خط واحد. والغلط؟ مسمار واحد طالع شوي.\nوعلماء نسخوا مفتاح من صورة من بُعد 60 متر، فلا تنزّل صورة مفتاحك.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nHow a lock knows your key, cut open in 3D, and why you should never post a photo of it. In simple English with Arabic text. AI voice.\n\n#shorts #قفل #engineering",
+   "tags": [
+    "قفل",
+    "مفتاح",
+    "كيف يشتغل القفل",
+    "هندسة",
+    "هل تعلم",
+    "علوم",
+    "lock",
+    "how locks work",
+    "pin tumbler",
     "engineering",
     "3D",
     "learn english",
@@ -1261,6 +1287,15 @@
    "n": 1,
    "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-1-lift.mp4",
    "caption": "انقطع حبل المصعد وأنت داخله. تطيح؟\nلا! وأغرب شي إن المصعد الفاضي ممكن يطيح لفوق.\nمين الرجّال اللي جربها بنفسه؟ اسمه 4 حروف بالإنجليزي، ومكتوب في مصاعد كثيرة.\nالصوت بالذكاء الاصطناعي.\n#مصعد #هندسة #هل_تعلم #علوم #engineering",
+   "kind": "engineering",
+   "hook": "fact"
+  },
+  {
+   "topic": "lock-1",
+   "format": "steps",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lock-1-lock.mp4",
+   "caption": "صورة مفتاحك تكفي تفتح بيتك! كيف؟\nداخل القفل خمس مسامير، ومفتاحك رقم سري محفور بالحديد.\nمين من ربعك يسوّيها وينزّل مفتاح بيته؟ منشنه قبل يجيه الحرامي.\nالصوت بالذكاء الاصطناعي.\n#قفل #مفتاح #هندسة #هل_تعلم #engineering",
    "kind": "engineering",
    "hook": "fact"
   },
