@@ -1,6 +1,6 @@
 {
  "last_added": {
-  "topic": "lock-1",
+  "topic": "lighter-1",
   "date": "2027-01-01"
  },
  "youtube": [
@@ -99,6 +99,31 @@
     "how locks work",
     "pin tumbler",
     "engineering",
+    "3D",
+    "learn english",
+    "shorts"
+   ],
+   "film_title": ""
+  },
+  {
+   "kind": "topic",
+   "topic": "lighter-1",
+   "format": "steps",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lighter-1-lighter.mp4",
+   "hook": "question",
+   "title": "ليش ما تنفجر الولاعة بيدك؟ #shorts",
+   "description": "نار فوق، وغاز سايل تحتها على طول. نفتح الولاعة ونشوف ليش النار ما تدخل: داخلها ما فيه هوا، والنار بدون هوا تختنق.\nبس بالسيارة الحارة الضغط يزيد لين تنفجر، فلا تخليها بالسيارة.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhy a lighter does not blow up in your hand, cut open in 3D, and why you never leave it in a hot car. In simple English with Arabic text. AI voice.\n\n#shorts #ولاعة #engineering",
+   "tags": [
+    "ولاعة",
+    "كيف تشتغل الولاعة",
+    "سلامة",
+    "هندسة",
+    "هل تعلم",
+    "علوم",
+    "lighter",
+    "how a lighter works",
+    "butane",
     "3D",
     "learn english",
     "shorts"
@@ -1282,15 +1307,6 @@
  ],
  "tiktok": [
   {
-   "topic": "lift-1",
-   "format": "steps",
-   "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-1-lift.mp4",
-   "caption": "انقطع حبل المصعد وأنت داخله. تطيح؟\nلا! وأغرب شي إن المصعد الفاضي ممكن يطيح لفوق.\nمين الرجّال اللي جربها بنفسه؟ اسمه 4 حروف بالإنجليزي، ومكتوب في مصاعد كثيرة.\nالصوت بالذكاء الاصطناعي.\n#مصعد #هندسة #هل_تعلم #علوم #engineering",
-   "kind": "engineering",
-   "hook": "fact"
-  },
-  {
    "topic": "lock-1",
    "format": "steps",
    "n": 1,
@@ -1298,6 +1314,15 @@
    "caption": "صورة مفتاحك تكفي تفتح بيتك! كيف؟\nداخل القفل خمس مسامير، ومفتاحك رقم سري محفور بالحديد.\nمين من ربعك يسوّيها وينزّل مفتاح بيته؟ منشنه قبل يجيه الحرامي.\nالصوت بالذكاء الاصطناعي.\n#قفل #مفتاح #هندسة #هل_تعلم #engineering",
    "kind": "engineering",
    "hook": "fact"
+  },
+  {
+   "topic": "lighter-1",
+   "format": "steps",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lighter-1-lighter.mp4",
+   "caption": "نار فوق، وغاز سايل تحتها. ليش ولاعتك ما تنفجر بيدك؟\nالسر: داخلها ما فيه هوا، والنار بدون هوا تختنق.\nوتدري؟ أول ولاعة أقدم من الكبريت!\nمين خويك اللي دايم ينساها بالسيارة؟ منشنه قبل لا تنفجر.\nالصوت بالذكاء الاصطناعي.\n#ولاعة #سلامة #هندسة #هل_تعلم #engineering",
+   "kind": "home",
+   "hook": "question"
   },
   {
    "topic": "plane-1",
