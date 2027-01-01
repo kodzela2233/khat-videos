@@ -1,7 +1,7 @@
 {
  "last_added": {
-  "topic": "pump-1",
-  "date": "2026-12-31"
+  "topic": "lift-1",
+  "date": "2027-01-01"
  },
  "youtube": [
   {
@@ -54,6 +54,30 @@
     "how circuit breakers work",
     "تعلم الانجليزية"
    ]
+  },
+  {
+   "kind": "topic",
+   "topic": "lift-1",
+   "format": "steps",
+   "n": 1,
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-1-lift.mp4",
+   "hook": "fact",
+   "title": "انقطع حبل المصعد! ليش ما تطيح؟ #shorts",
+   "description": "نفتح العمارة ونشوف وش يمسك المصعد: أربعة حبال أو أكثر، وثقل أثقل من المصعد الفاضي، وفرامل طوارئ تعض السكة.\nوأخطر شي مو الحبل، الباب. لا تفتحه بالقوة.\n\nالكلام إنجليزي بسيط، والكتابة عربي. الصوت بالذكاء الاصطناعي.\n\nWhat happens when an elevator cable snaps, cut open in 3D. In simple English with Arabic text. AI voice.\n\n#shorts #مصعد #engineering",
+   "tags": [
+    "مصعد",
+    "هندسة",
+    "كيف يشتغل المصعد",
+    "هل تعلم",
+    "علوم",
+    "elevator",
+    "how elevators work",
+    "engineering",
+    "3D",
+    "learn english",
+    "shorts"
+   ],
+   "film_title": ""
   },
   {
    "kind": "topic",
@@ -1232,29 +1256,11 @@
  ],
  "tiktok": [
   {
-   "topic": "pump-1",
+   "topic": "lift-1",
    "format": "steps",
    "n": 1,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/pump-1-crane.mp4",
-   "caption": "ما أحد شال هالرافعة لفوق، رفعت نفسها بنفسها!\nتشتغل فوق هناك؟ ايه ولا مستحيل؟\nالصوت بالذكاء الاصطناعي.\n#رافعة #هندسة #أبراج #هل_تعلم #engineering",
-   "kind": "engineering",
-   "hook": "question"
-  },
-  {
-   "topic": "pump-1",
-   "format": "steps",
-   "n": 2,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/pump-1-pump.mp4",
-   "caption": "ثقب صغير يعرف متى يمتلي تانكي سيارتك!\nبصراحة: توقف عند التكة، ولا تزيد شوي؟\nالصوت بالذكاء الاصطناعي.\n#بنزين #سيارات #هندسة #هل_تعلم #engineering",
-   "kind": "engineering",
-   "hook": "fact"
-  },
-  {
-   "topic": "pump-1",
-   "format": "steps",
-   "n": 3,
-   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/pump-1-wheel.mp4",
-   "caption": "عجلة عملاقة ترفع القوارب، ومعها الموية!\nتركبها ولا تخاف؟\nالصوت بالذكاء الاصطناعي.\n#هندسة #قوارب #اسكتلندا #هل_تعلم #engineering",
+   "video_url": "https://raw.githubusercontent.com/kodzela2233/khat-videos/main/lift-1-lift.mp4",
+   "caption": "انقطع حبل المصعد وأنت داخله. تطيح؟\nلا! وأغرب شي إن المصعد الفاضي ممكن يطيح لفوق.\nمين الرجّال اللي جربها بنفسه؟ اسمه 4 حروف بالإنجليزي، ومكتوب في مصاعد كثيرة.\nالصوت بالذكاء الاصطناعي.\n#مصعد #هندسة #هل_تعلم #علوم #engineering",
    "kind": "engineering",
    "hook": "fact"
   },
